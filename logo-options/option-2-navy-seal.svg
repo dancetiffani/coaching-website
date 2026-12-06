@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="1280" height="780" role="img" aria-labelledby="t">
+  <title id="t">Check and Connect Family Services: Your bridge to staying connected with the ones you love</title>
+  <rect width="640" height="400" fill="#FBF6EC"/>
+  <g transform="translate(225 16) scale(0.95)">
+    <defs><clipPath id="c"><circle cx="100" cy="100" r="88"/></clipPath></defs>
+    <circle cx="100" cy="100" r="97" fill="#1F2F4D"/>
+    <circle cx="100" cy="100" r="89" fill="none" stroke="#E2C27A" stroke-width="1.6"/>
+    <g clip-path="url(#c)"><g transform="translate(100 104) scale(0.9) translate(-100 -118)">
+    <!-- soft water lines -->
+    <g fill="none" stroke="#FBF6EC" stroke-width="2" stroke-linecap="round" opacity="0.35">
+      <path d="M52 172 Q62 167 72 172 T92 172"/>
+      <path d="M108 172 Q118 167 128 172 T148 172"/>
+    </g>
+    <!-- bridge -->
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <g stroke="#FBF6EC" stroke-width="2.5" opacity="0.55">
+        <line x1="70" y1="128" x2="70" y2="148"/>
+        <line x1="80" y1="121" x2="80" y2="141"/>
+        <line x1="90" y1="116.5" x2="90" y2="137.5"/>
+        <line x1="100" y1="115" x2="100" y2="136"/>
+        <line x1="110" y1="116.5" x2="110" y2="137.5"/>
+        <line x1="120" y1="121" x2="120" y2="141"/>
+        <line x1="130" y1="128" x2="130" y2="148"/>
+      </g>
+      <path d="M58 160 Q100 112 142 160" stroke="#E2C27A" stroke-width="4.5"/>
+      <path d="M12 138 H60 Q100 92 140 138 H188" stroke="#E2C27A" stroke-width="7"/>
+    </g>
+    <!-- heart -->
+    <path d="M100 90 C87 82 84 71 91 67.5 C95.5 65.3 99 67.5 100 71 C101 67.5 104.5 65.3 109 67.5 C116 71 113 82 100 90 Z" fill="#E2C27A"/>
+    <!-- older loved one with cane -->
+    <g>
+      <path d="M44 121 Q49 119 49.5 126 L49 134.5" fill="none" stroke="#E2C27A" stroke-width="3" stroke-linecap="round"/>
+      <path d="M20 134.5 L22 123 Q24 113.5 32.5 113.5 Q41 114 41.5 123 L42 134.5 Z" fill="#FBF6EC"/>
+      <path d="M37 118 L45 122" stroke="#FBF6EC" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="32" cy="104.5" r="7" fill="#FBF6EC"/>
+      <path d="M26 101 Q32 95 38.5 101" fill="none" stroke="#E7D3A6" stroke-width="2.4" stroke-linecap="round"/>
+      <path d="M29.5 106.5 Q32.5 109 35.5 106.5" fill="none" stroke="#1F2F4D" stroke-width="1.4" stroke-linecap="round"/>
+    </g>
+    <!-- family waving -->
+    <g stroke-linecap="round">
+      <!-- adult 1 -->
+      <path d="M143 120 L135 108" stroke="#FBF6EC" stroke-width="4"/>
+      <path d="M142 134.5 V122 Q142 113.5 150 113.5 Q158 113.5 158 122 V134.5 Z" fill="#FBF6EC"/>
+      <circle cx="150" cy="104.5" r="7" fill="#FBF6EC"/>
+      <path d="M147 106.5 Q150 109 153 106.5" fill="none" stroke="#1F2F4D" stroke-width="1.4"/>
+      <!-- child -->
+      <path d="M161 127 L156 119" stroke="#E2C27A" stroke-width="3.5"/>
+      <path d="M161 134.5 V129 Q161 123.5 166.5 123.5 Q172 123.5 172 129 V134.5 Z" fill="#E2C27A"/>
+      <circle cx="166.5" cy="117" r="5.5" fill="#E2C27A"/>
+      <path d="M164.3 118.6 Q166.5 120.4 168.7 118.6" fill="none" stroke="#1F2F4D" stroke-width="1.2"/>
+      <!-- adult 2 -->
+      <path d="M176 120 L169 107.5" stroke="#FBF6EC" stroke-width="4"/>
+      <path d="M175 134.5 V122 Q175 113.5 182 113.5 Q189 113.5 189 122 V134.5 Z" fill="#FBF6EC"/>
+      <circle cx="182" cy="104.5" r="6.5" fill="#FBF6EC"/>
+      <path d="M179.2 106.4 Q182 108.8 184.8 106.4" fill="none" stroke="#1F2F4D" stroke-width="1.4"/>
+    </g>
+
+    </g></g>
+  </g>
+  <g text-anchor="middle" font-family="'Cormorant Garamond', 'Playfair Display', Georgia, 'Times New Roman', serif">
+    <text x="320" y="262" font-size="34" fill="#1F2F4D" letter-spacing="5">CHECK AND CONNECT</text>
+    <text x="320" y="300" font-size="27" font-style="italic" fill="#B08A35">Family Services</text>
+    <line x1="230" y1="324" x2="290" y2="324" stroke="#C9A24B" stroke-width="1.2"/>
+    <line x1="350" y1="324" x2="410" y2="324" stroke="#C9A24B" stroke-width="1.2"/>
+    <path d="M320 330 C313 325.5 311.5 320 315.5 318.2 C317.8 317.2 319.5 318.4 320 320.2 C320.5 318.4 322.2 317.2 324.5 318.2 C328.5 320 327 325.5 320 330 Z" fill="#C9A24B"/>
+    <text x="320" y="360" font-size="17" fill="#5C6680" letter-spacing="0.4">Your bridge to staying connected with the ones you love</text>
+  </g>
+</svg>

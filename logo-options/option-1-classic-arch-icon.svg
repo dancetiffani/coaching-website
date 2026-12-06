@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="512" height="512" role="img" aria-labelledby="t">
+  <title id="t">Check and Connect Family Services icon</title>
+  <rect width="200" height="200" rx="40" fill="#FBF6EC"/>
+  <rect x="7" y="7" width="186" height="186" rx="34" fill="none" stroke="#C9A24B" stroke-width="1.5" opacity="0.7"/>
+  <g transform="translate(100 100) scale(0.84) translate(-100 -120)">
+    <!-- soft water lines -->
+    <g fill="none" stroke="#C9A24B" stroke-width="2" stroke-linecap="round" opacity="0.55">
+      <path d="M52 172 Q62 167 72 172 T92 172"/>
+      <path d="M108 172 Q118 167 128 172 T148 172"/>
+    </g>
+    <!-- bridge -->
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <g stroke="#C9A24B" stroke-width="2.5">
+        <line x1="70" y1="128" x2="70" y2="148"/>
+        <line x1="80" y1="121" x2="80" y2="141"/>
+        <line x1="90" y1="116.5" x2="90" y2="137.5"/>
+        <line x1="100" y1="115" x2="100" y2="136"/>
+        <line x1="110" y1="116.5" x2="110" y2="137.5"/>
+        <line x1="120" y1="121" x2="120" y2="141"/>
+        <line x1="130" y1="128" x2="130" y2="148"/>
+      </g>
+      <path d="M58 160 Q100 112 142 160" stroke="#1F2F4D" stroke-width="4.5"/>
+      <path d="M12 138 H60 Q100 92 140 138 H188" stroke="#1F2F4D" stroke-width="7"/>
+    </g>
+    <!-- heart -->
+    <path d="M100 90 C87 82 84 71 91 67.5 C95.5 65.3 99 67.5 100 71 C101 67.5 104.5 65.3 109 67.5 C116 71 113 82 100 90 Z" fill="#C9A24B"/>
+    <!-- older loved one with cane -->
+    <g>
+      <path d="M44 121 Q49 119 49.5 126 L49 134.5" fill="none" stroke="#C9A24B" stroke-width="3" stroke-linecap="round"/>
+      <path d="M20 134.5 L22 123 Q24 113.5 32.5 113.5 Q41 114 41.5 123 L42 134.5 Z" fill="#1F2F4D"/>
+      <path d="M37 118 L45 122" stroke="#1F2F4D" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="32" cy="104.5" r="7" fill="#1F2F4D"/>
+      <path d="M26 101 Q32 95 38.5 101" fill="none" stroke="#E7D3A6" stroke-width="2.4" stroke-linecap="round"/>
+      <path d="M29.5 106.5 Q32.5 109 35.5 106.5" fill="none" stroke="#FBF6EC" stroke-width="1.4" stroke-linecap="round"/>
+    </g>
+    <!-- family waving -->
+    <g stroke-linecap="round">
+      <!-- adult 1 -->
+      <path d="M143 120 L135 108" stroke="#1F2F4D" stroke-width="4"/>
+      <path d="M142 134.5 V122 Q142 113.5 150 113.5 Q158 113.5 158 122 V134.5 Z" fill="#1F2F4D"/>
+      <circle cx="150" cy="104.5" r="7" fill="#1F2F4D"/>
+      <path d="M147 106.5 Q150 109 153 106.5" fill="none" stroke="#FBF6EC" stroke-width="1.4"/>
+      <!-- child -->
+      <path d="M161 127 L156 119" stroke="#C9A24B" stroke-width="3.5"/>
+      <path d="M161 134.5 V129 Q161 123.5 166.5 123.5 Q172 123.5 172 129 V134.5 Z" fill="#C9A24B"/>
+      <circle cx="166.5" cy="117" r="5.5" fill="#C9A24B"/>
+      <path d="M164.3 118.6 Q166.5 120.4 168.7 118.6" fill="none" stroke="#FBF6EC" stroke-width="1.2"/>
+      <!-- adult 2 -->
+      <path d="M176 120 L169 107.5" stroke="#1F2F4D" stroke-width="4"/>
+      <path d="M175 134.5 V122 Q175 113.5 182 113.5 Q189 113.5 189 122 V134.5 Z" fill="#1F2F4D"/>
+      <circle cx="182" cy="104.5" r="6.5" fill="#1F2F4D"/>
+      <path d="M179.2 106.4 Q182 108.8 184.8 106.4" fill="none" stroke="#FBF6EC" stroke-width="1.4"/>
+    </g>
+
+  </g>
+</svg>

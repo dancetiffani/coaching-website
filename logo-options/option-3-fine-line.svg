@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 230" width="1520" height="460" role="img" aria-labelledby="t">
+  <title id="t">Check and Connect Family Services: Your bridge to staying connected with the ones you love</title>
+  <rect width="760" height="230" fill="#FBF6EC"/>
+  <g transform="translate(14 -1) scale(1.05)">
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M50 124 H150" stroke="#C9A24B" stroke-width="1.7639999999999998" opacity="0.7"/>
+    <path d="M74 128 A26 26 0 0 0 126 128" stroke="#C9A24B" stroke-width="2.016" stroke-dasharray="4.32 4.680000000000001" opacity="0.55"/>
+    <g stroke="#C9A24B" stroke-width="2.52"><line x1="82" y1="87.8" x2="82" y2="101.2"/><line x1="91" y1="83.8" x2="91" y2="95.6"/><line x1="100" y1="82.5" x2="100" y2="94.0"/><line x1="109" y1="83.8" x2="109" y2="95.6"/><line x1="118" y1="87.8" x2="118" y2="101.2"/></g>
+    <path d="M74 120 A26 26 0 0 1 126 120" stroke="#C9A24B" stroke-width="3.6"/>
+    <path d="M14 120 H62 C72 70 128 70 138 120 H190" stroke="#1F2F4D" stroke-width="3.6"/>
+    <path transform="translate(0 -4)" d="M100 72 C86 63 84 52 91 49 C95.5 47.3 99 49.5 100 53 C101 49.5 104.5 47.3 109 49 C116 52 114 63 100 72 Z" stroke="#C9A24B" stroke-width="3.6"/>
+    <g stroke="#1F2F4D" stroke-width="3.6">
+      <circle cx="31.5" cy="93" r="6.5"/>
+      <path d="M26 88.5 Q31.5 84 37 88.5" stroke="#C9A24B" stroke-width="2.52"/>
+      <path d="M21 118 V111 Q21 102 30 102 Q39 102 39 111 V118"/>
+      <path d="M38 108 L45.5 106"/>
+      <path d="M45 106 Q45.5 101 49 102 Q51.5 103 51.5 107 V118" stroke="#C9A24B"/>
+      <circle cx="149" cy="92" r="6.5"/>
+      <path d="M140 118 V110 Q140 101 149 101 Q158 101 158 110 V118"/>
+      <path d="M142.5 105 L135 95"/>
+      <circle cx="166" cy="102" r="5" stroke="#C9A24B"/>
+      <path d="M159.5 118 V114.5 Q159.5 109 166 109 Q172.5 109 172.5 114.5 V118" stroke="#C9A24B"/>
+      <circle cx="181.5" cy="92" r="6.5"/>
+      <path d="M173 118 V110 Q173 101 181.5 101 Q190 101 190 110 V118"/>
+      <path d="M188 105 L193 94"/>
+    </g>
+  </g>
+  </g>
+  <line x1="236" y1="52" x2="236" y2="178" stroke="#C9A24B" stroke-width="1.2"/>
+  <g font-family="'Cormorant Garamond', 'Playfair Display', Georgia, 'Times New Roman', serif">
+    <text x="262" y="104" font-size="48" fill="#1F2F4D">Check and Connect</text>
+    <text x="264" y="136" font-size="16" fill="#B08A35" letter-spacing="7.5">FAMILY SERVICES</text>
+    <text x="263" y="172" font-size="17" font-style="italic" fill="#5C6680">Your bridge to staying connected with the ones you love</text>
+  </g>
+</svg>
