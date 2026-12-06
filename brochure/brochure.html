@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Check and Connect Family Services | Trifold Brochure</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+<!--
+  PRINTING
+  - Paper: US Letter, LANDSCAPE (11 x 8.5 in). Print at 100% / "Actual size" (not "Fit to page").
+  - Double-sided: "Flip on SHORT edge" (most printers call it that for landscape pages).
+    Page 1 = OUTSIDE, page 2 = INSIDE.
+  - Letter fold: fold the right panel of the INSIDE (Membership) in first, then fold the left panel over it,
+    so the front cover ends up on top.
+  - The panel that tucks inside is 1/16 in narrower so the brochure closes flat.
+
+  SWAP IN YOUR OWN PHOTOS:
+  - Put your photos in images/originals/ named cover.jpg, inside.jpg and experience.jpg
+    (front cover / inside left "When You Can't Be There" / inside right "Experience").
+  - Run: python3 make-photos.py   (it adds the soft cream fade and glow and writes images/*.jpg)
+  - Then re-export the PDF. Search this file for "PHOTO:" to see where each one appears.
+  Wide (landscape) photos with the people near the center work best.
+
+  CONTACT DETAILS: search this file for "CONTACT:" and replace the phone, email and website.
+-->
+<style>
+@page { size: 11in 8.5in; margin: 0; }
+:root{
+  --navy:#1B2A47; --navy-2:#22345A; --gold:#C29B4A; --gold-ink:#85601C; --gold-soft:#E2C27A;
+  --cream:#FBF6EC; --cream-2:#F6EEDF; --ink:#2A3550; --muted:#58617A;
+  --serif:'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --sans:'Lato', 'Helvetica Neue', Arial, sans-serif;
+  --full:3.6875in; --flap:3.625in;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:#d9d6cf}
+body{font:400 10pt/1.55 var(--sans);color:var(--ink);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.sheet{width:11in;height:8.5in;display:flex;background:var(--cream);margin:0.4in auto;box-shadow:0 6px 30px rgba(0,0,0,.18);overflow:hidden;position:relative}
+@media print{html,body{background:none}.sheet{margin:0;box-shadow:none;page-break-after:always;break-after:page}.sheet:last-child{page-break-after:auto;break-after:auto}}
+.panel{height:8.5in;position:relative;padding:0.5in 0.42in;display:flex;flex-direction:column;overflow:hidden}
+.w-full{width:var(--full)} .w-flap{width:var(--flap)}
+h1,h2,h3{font-family:var(--serif);font-weight:500;color:var(--navy);line-height:1.08}
+h2{font-size:23pt;margin-bottom:12pt}
+h3{font-size:13.5pt;font-weight:600;margin-bottom:1.5pt}
+p{margin-bottom:8pt}
+.eyebrow{font:700 7pt/1 var(--sans);letter-spacing:.3em;text-transform:uppercase;color:var(--gold-ink);margin-bottom:10pt;display:block}
+.rule{width:44pt;height:1px;background:var(--gold);margin:14pt 0}
+.rule.c{margin-left:auto;margin-right:auto}
+.center{text-align:center}
+
+/* soft heavenly haze behind photos */
+.haze{position:relative;margin:0 -0.42in}
+.haze img.photo{display:block;width:100%;object-fit:cover}
+
+/* ---------- OUTSIDE ---------- */
+/* Inside flap: Our Promise */
+.promise{background:var(--cream)}
+.promise .item{display:flex;gap:10pt;margin-bottom:13pt}
+.promise .item svg{flex:0 0 22pt;height:22pt;margin-top:1pt}
+.promise .item p{color:var(--muted);font-size:9.5pt;margin:0}
+.note{margin-top:auto;border-top:1px solid rgba(194,155,74,.55);padding-top:10pt;font-size:8pt;line-height:1.5;color:var(--muted);font-style:italic}
+
+/* Back panel: consultation (navy) */
+.back{background:radial-gradient(ellipse 120% 70% at 50% 30%, #24375E 0%, var(--navy) 60%);color:#E7E2D6;text-align:center}
+.back h2{color:var(--cream);font-size:24pt}
+.back .eyebrow{color:var(--gold-soft)}
+.back p{color:#CDD0D9;font-size:10pt}
+.back .seal{width:0.95in;height:0.95in;margin:0 auto 18pt}
+.contact{margin:16pt 0 0;display:grid;gap:13pt}
+.contact small{display:block;font:700 6.8pt/1 var(--sans);letter-spacing:.3em;text-transform:uppercase;color:var(--gold-soft);margin-bottom:5pt}
+.contact span{font:500 13pt/1.2 var(--serif);color:var(--cream);letter-spacing:.02em}
+.closing{margin-top:auto;font:italic 500 13pt/1.35 var(--serif);color:var(--gold-soft)}
+
+/* Front cover */
+.cover{text-align:center;background:var(--cream)}
+.cover .seal{width:1.55in;height:1.55in;margin:0 auto 14pt}
+.cover h1{font-size:25pt;line-height:1.05}
+.cover h1 .sub{display:block;font:700 8.4pt/1 var(--sans);letter-spacing:.38em;text-transform:uppercase;color:var(--gold-ink);margin-top:9pt}
+.cover .tagline{font:500 12.5pt/1.4 var(--serif);color:var(--gold-ink);margin:0 auto;max-width:2.7in}
+.cover .haze{margin-top:auto}
+.cover .haze img.photo{height:3in}
+.band{position:absolute;left:0;right:0;bottom:0;height:0.62in;z-index:3}
+.band svg{width:100%;height:100%;display:block}
+
+/* ---------- INSIDE ---------- */
+.inside-left .haze{margin-top:0;margin-bottom:6pt}
+.inside-left .haze img.photo{height:2.75in}
+.inside-left p.lead{font:500 13pt/1.45 var(--serif);color:var(--navy)}
+.inside-left .places{display:flex;justify-content:space-between;margin-top:auto;padding-top:12pt;border-top:1px solid rgba(194,155,74,.5)}
+.inside-left .places span{font:700 6.8pt/1.3 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--gold-ink);text-align:center;flex:1}
+
+.whatwe{background:linear-gradient(180deg,#FFFDF8 0%, var(--cream-2) 100%)}
+.whatwe ol{list-style:none;margin-top:4pt}
+.whatwe li{display:flex;gap:11pt;padding:11pt 0;border-bottom:1px solid rgba(194,155,74,.35)}
+.whatwe li:last-child{border-bottom:0}
+.whatwe .n{font:italic 500 21pt/1 var(--serif);color:var(--gold);flex:0 0 18pt}
+.whatwe li p{margin:0;color:var(--muted);font-size:9.4pt}
+
+.exp .haze{margin-top:0;margin-bottom:4pt}
+.exp .haze img.photo{height:2in}
+.exp h2{font-size:21pt;margin-bottom:9pt}
+.exp p{font-size:9.6pt}
+.member{margin-top:auto;background:var(--navy);color:#E2DED3;border-radius:6pt;padding:13pt 15pt 14pt;position:relative}
+.member::before{content:"";position:absolute;inset:4pt;border:1px solid rgba(226,194,122,.55);border-radius:4pt;pointer-events:none}
+.member h3{color:var(--cream);font-size:15pt;margin-bottom:6pt}
+.member ul{list-style:none;font-size:9pt;line-height:1.5}
+.member li{padding-left:12pt;position:relative;margin-bottom:3pt;color:#D3D6DE}
+.member li::before{content:"";position:absolute;left:0;top:.55em;width:5pt;height:5pt;background:var(--gold-soft);transform:rotate(45deg)}
+.member .call{margin-top:8pt;font:italic 500 11.5pt/1.3 var(--serif);color:var(--gold-soft)}
+
+/* screen-only labels */
+.label{font:700 11px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:#6b675f;text-align:center;margin-top:24px}
+@media print{.label{display:none}}
+</style>
+</head>
+<body>
+
+<p class="label">Side 1: Outside (inside flap · back · front cover)</p>
+<!-- ======================= SIDE 1: OUTSIDE ======================= -->
+<section class="sheet">
+
+  <!-- Inside flap (left) -->
+  <div class="panel w-flap promise">
+    <span class="eyebrow">Our Promise</span>
+    <h2>Our Promise to Your Family</h2>
+    <div class="item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#C29B4A" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 L19 6 V11.5 C19 16 15.8 19.4 12 21 C8.2 19.4 5 16 5 11.5 V6 Z"/><path d="M12 15.6 C8.9 13.6 8.4 11.4 9.8 10.6 C10.7 10.1 11.6 10.6 12 11.4 C12.4 10.6 13.3 10.1 14.2 10.6 C15.6 11.4 15.1 13.6 12 15.6 Z"/></svg>
+      <div><h3>Discretion &amp; Dignity</h3><p>Every visit is private, respectful and centered on your loved one.</p></div>
+    </div>
+    <div class="item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#C29B4A" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5.5" width="16" height="14.5" rx="2"/><path d="M4 10 H20 M8.5 3.5 V7 M15.5 3.5 V7"/><path d="M9 14.6 L11.2 16.8 L15.4 12.6"/></svg>
+      <div><h3>Consistent, Reliable Scheduling</h3><p>Visits you and your loved one can count on, week after week.</p></div>
+    </div>
+    <div class="item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#C29B4A" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6.5 H20 V16.5 H10 L6 20 V16.5 H4 Z"/><path d="M12 14 C9.6 12.5 9.2 10.8 10.3 10.2 C11 9.8 11.7 10.2 12 10.8 C12.3 10.2 13 9.8 13.7 10.2 C14.8 10.8 14.4 12.5 12 14 Z"/></svg>
+      <div><h3>Heartfelt Communication</h3><p>A warm, personal update after every single visit.</p></div>
+    </div>
+    <div class="item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="#C29B4A" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.4"/><path d="M5.5 20 C5.5 15.6 8.4 13.2 12 13.2 C15.6 13.2 18.5 15.6 18.5 20"/><path d="M15.8 16.4 L17.4 18 L20.4 15"/></svg>
+      <div><h3>Trusted Companions</h3><p>Background-cleared and CPR-certified, chosen for their warmth and character.</p></div>
+    </div>
+    <p class="note">We provide companionship and connection, not medical or hands-on care. Any needs we notice are always shared with you and with facility staff.</p>
+  </div>
+
+  <!-- Back panel (middle) -->
+  <div class="panel w-full back">
+    <img class="seal" src="images/logo-icon.svg" alt="Check and Connect Family Services seal">
+    <span class="eyebrow">Begin With a Conversation</span>
+    <h2>Begin With a Private Consultation</h2>
+    <div class="rule c"></div>
+    <p>Every family is different. We invite you to a private, no-obligation consultation to design the right plan together.</p>
+    <div class="contact">
+      <!-- CONTACT: replace these three placeholders with your real details -->
+      <div><small>Telephone</small><span>(000) 000-0000</span></div>
+      <div><small>Email</small><span>hello@yourdomain.com</span></div>
+      <div><small>Website</small><span>www.yourwebsite.com</span></div>
+    </div>
+    <p class="closing">Keeping families connected with their loved ones.</p>
+  </div>
+
+  <!-- Front cover (right) -->
+  <div class="panel w-full cover">
+    <img class="seal" src="images/logo-icon.svg" alt="Check and Connect Family Services seal">
+    <h1>Check and Connect<span class="sub">Family Services</span></h1>
+    <div class="rule c"></div>
+    <p class="tagline">Your bridge to staying connected with the ones you love</p>
+    <div class="haze">
+      <!-- PHOTO: front cover. Replace images/cover.jpg -->
+      <img class="photo" src="images/cover.jpg" alt="A visitor smiling with an older loved one">
+    </div>
+    <div class="band" aria-hidden="true">
+      <svg viewBox="0 0 360 60" preserveAspectRatio="none"><path d="M0 26 C90 2 270 2 360 26 V60 H0 Z" fill="#1B2A47"/><path d="M0 26 C90 2 270 2 360 26" fill="none" stroke="#C29B4A" stroke-width="1.2" vector-effect="non-scaling-stroke"/></svg>
+    </div>
+  </div>
+</section>
+
+<p class="label">Side 2: Inside (left · middle · right)</p>
+<!-- ======================= SIDE 2: INSIDE ======================= -->
+<section class="sheet">
+
+  <!-- Inside left -->
+  <div class="panel w-full inside-left">
+    <div class="haze">
+      <!-- PHOTO: inside left. Replace images/inside.jpg -->
+      <img class="photo" src="images/inside.jpg" alt="A visitor sharing a warm moment with an older loved one">
+    </div>
+    <h2>When You Can&rsquo;t Be There, We Can.</h2>
+    <p class="lead">Life, work and distance can keep you from visiting as often as your heart wants.</p>
+    <p>We give your loved one warm, personal company in their nursing home, hospital or care community, and keep you close no matter where you are.</p>
+    <div class="places"><span>Nursing<br>Homes</span><span>Hospitals</span><span>Care<br>Communities</span></div>
+  </div>
+
+  <!-- Inside middle -->
+  <div class="panel w-full whatwe">
+    <span class="eyebrow">Our Visits</span>
+    <h2>What We Do</h2>
+    <ol>
+      <li><span class="n">1</span><div><h3>Unhurried Visits</h3><p>Personal, hour-long visits with time to truly connect.</p></div></li>
+      <li><span class="n">2</span><div><h3>A Familiar Face</h3><p>The same trusted companion whenever possible.</p></div></li>
+      <li><span class="n">3</span><div><h3>Live FaceTime Moments</h3><p>See and talk with your loved one during our visits.</p></div></li>
+      <li><span class="n">4</span><div><h3>Updates &amp; Keepsakes</h3><p>A warm update and a keepsake photo after every visit.</p></div></li>
+      <li><span class="n">5</span><div><h3>A Caring Set of Eyes</h3><p>Thoughtful attention, so you always know how they are.</p></div></li>
+    </ol>
+  </div>
+
+  <!-- Inside right (tucks in when folded) -->
+  <div class="panel w-flap exp">
+    <div class="haze">
+      <!-- PHOTO: inside right. Replace images/experience.jpg -->
+      <img class="photo" src="images/experience.jpg" alt="An older loved one enjoying a visit">
+    </div>
+    <h2>The Check and Connect Experience</h2>
+    <p>Before our first visit, we learn your loved one&rsquo;s story, favorite music and the names that make them smile, and we bring your messages and photos with us.</p>
+    <p>Every visit centers on them and ends with something to look forward to: our next visit.</p>
+    <div class="member">
+      <h3>Membership Options</h3>
+      <ul>
+        <li>Monthly memberships</li>
+        <li>Fully custom arrangements</li>
+        <li>Holiday and special-occasion visits</li>
+      </ul>
+      <p class="call">Call for a private consultation.</p>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>
