@@ -33,21 +33,21 @@
       <path d="M120 151 H130 L132.5 190 H117.5 Z M270 151 H280 L282.5 190 H267.5 Z" fill="#1B2A47"/>
       <!-- gold arcs: from her waving hand, through the heart, to the mother's waving hand -->
       <g class="threads" fill="none" stroke="#C29B4A" stroke-width="1.8" stroke-linecap="round">
-        <path d="M113.6 105.6 C125 68 152 41 180.5 40.5"/>
+        <path d="M111.6 98.2 C123 65 152 41 180.5 40.5"/>
         <path d="M229.5 40.5 C255 41 280 58 291.6 81.6"/>
       </g>
       <path transform="translate(205 45) scale(2.6)" d="M0 9 C-9 3.5 -11 -3 -7.5 -6.5 C-4.8 -9 -1.2 -8 0 -4.8 C1.2 -8 4.8 -9 7.5 -6.5 C11 -3 9 3.5 0 9 Z" fill="#C29B4A"/>
-      <!-- older loved one (faces right): frail, deeply curved back, head low, leaning on her cane, gentle wave -->
+      <!-- older loved one (faces right): gently curved back, head forward, leaning on her cane, gentle wave -->
       <g transform="translate(92 147.6) scale(0.76)" fill="#1B2A47">
-        <circle cx="9" cy="-51.8" r="3"/>
-        <circle cx="14" cy="-47" r="6"/>
-        <path d="M6 -46 L11.6 -50.4 L13.8 -44.6 L9 -42 Z"/>
-        <path d="M9.4 -42.4 C5.4 -51 -1.6 -54 -7 -51.4 C-12.8 -48.4 -14 -38.4 -11.8 -30 C-10.6 -25 -9.2 -21 -9.8 -14 Q-9.8 -12 -7.8 -12 L9.6 -12 Q11.6 -12 11.2 -14.4 C10.2 -20 8.6 -26 8.8 -31 C9 -35 11 -38.6 9.4 -42.4 Z"/>
-        <path d="M8.4 -42 Q21 -38 25 -43 Q26.6 -45.4 27.4 -47.4" fill="none" stroke="#1B2A47" stroke-linecap="round" stroke-linejoin="round" stroke-width="4.2"/>
-        <circle cx="27.8" cy="-49.8" r="2.6"/>
-        <path d="M7.6 -39.6 Q11.6 -31 20 -27.6" fill="none" stroke="#1B2A47" stroke-linecap="round" stroke-linejoin="round" stroke-width="4.2"/>
-        <circle cx="20.6" cy="-27.6" r="2.6"/>
-        <path d="M17.8 -27.8 Q20.6 -31.8 23.2 -28.2 L25.4 -1" fill="none" stroke="#1B2A47" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4"/>
+        <circle cx="5" cy="-62.4" r="3.1"/>
+        <circle cx="10.6" cy="-58" r="6.2"/>
+        <path d="M3.8 -56.8 L8.6 -61 L10.4 -55.4 L6.4 -52.8 Z"/>
+        <path d="M8 -52.6 C5 -59 -0.6 -61.8 -5.4 -60.6 C-10 -59.2 -11.6 -52.4 -11.2 -45.4 C-10.8 -36 -10.6 -26 -11 -14 Q-11 -12 -9 -12 L9.8 -12 Q11.8 -12 11.4 -14.4 C10.6 -22 9.8 -30 10 -37 C10.2 -43 10.8 -49 8 -52.6 Z"/>
+        <path d="M6.6 -51 Q18.6 -47 22.4 -52.2 Q24 -54.6 24.6 -57" fill="none" stroke="#1B2A47" stroke-linecap="round" stroke-linejoin="round" stroke-width="4.2"/>
+        <circle cx="25" cy="-59.4" r="2.6"/>
+        <path d="M6.4 -48.6 Q10.4 -39 18.6 -34.6" fill="none" stroke="#1B2A47" stroke-linecap="round" stroke-linejoin="round" stroke-width="4.2"/>
+        <circle cx="19.2" cy="-34.6" r="2.6"/>
+        <path d="M16.4 -34.8 Q19.2 -38.8 21.8 -35.2 L24 -1" fill="none" stroke="#1B2A47" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4"/>
         <path d="M-4.4 -12.5 Q-2.2 -7.6 -3.8 -3 M3.8 -12.5 Q6 -7.6 4.6 -3" fill="none" stroke="#1B2A47" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.6"/>
         <ellipse cx="-2.6" cy="-1.5" rx="3.2" ry="1.6"/><ellipse cx="6" cy="-1.5" rx="3.2" ry="1.6"/>
       </g>
