@@ -16,7 +16,7 @@
   - The panel that tucks inside is 1/16 in narrower so the brochure closes flat.
 
   SWAP IN YOUR OWN PHOTOS:
-  - Put your photos in images/originals/ named cover.jpg, inside.jpg and experience.jpg
+  - Put your photos in images/originals/ named cover.jpg, inside.jpg, middle.jpg and experience.jpg
     (front cover / inside left "When You Can't Be There" / inside right "Experience").
   - Run: python3 make-photos.py   (it adds the soft cream fade and glow and writes images/*.jpg)
   - Then re-export the PDF. Search this file for "PHOTO:" to see where each one appears.
@@ -90,9 +90,11 @@ p{margin-bottom:8pt}
 .inside-left .places{display:flex;justify-content:space-between;margin-top:auto;padding-top:12pt;border-top:1px solid rgba(194,155,74,.5)}
 .inside-left .places span{font:700 6.8pt/1.3 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--gold-ink);text-align:center;flex:1}
 
-.whatwe{background:linear-gradient(180deg,#FFFDF8 0%, var(--cream-2) 100%)}
+.whatwe{background:var(--cream)}
+.whatwe .haze{margin-top:auto;margin-bottom:-0.5in}
+.whatwe .haze img.photo{height:2.85in}
 .whatwe ol{list-style:none;margin-top:4pt}
-.whatwe li{display:flex;gap:11pt;padding:11pt 0;border-bottom:1px solid rgba(194,155,74,.35)}
+.whatwe li{display:flex;gap:11pt;padding:6.5pt 0;border-bottom:1px solid rgba(194,155,74,.35)}
 .whatwe li:last-child{border-bottom:0}
 .whatwe .n{font:italic 500 21pt/1 var(--serif);color:var(--gold);flex:0 0 18pt}
 .whatwe li p{margin:0;color:var(--muted);font-size:9.4pt}
@@ -202,6 +204,10 @@ p{margin-bottom:8pt}
       <li><span class="n">4</span><div><h3>Updates &amp; Keepsakes</h3><p>A warm update and a keepsake photo after every visit.</p></div></li>
       <li><span class="n">5</span><div><h3>A Caring Set of Eyes</h3><p>Thoughtful attention, so you always know how they are.</p></div></li>
     </ol>
+    <div class="haze">
+      <!-- MIDDLE PHOTO: replace images/originals/middle.jpg, then run make-photos.py -->
+      <img class="photo" src="images/middle.jpg" alt="A smiling older loved one">
+    </div>
   </div>
 
   <!-- Inside right (tucks in when folded) -->

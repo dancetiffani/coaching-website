@@ -1,6 +1,6 @@
 """Bakes the soft cream fade and warm golden glow into the brochure photos.
 
-Put your own photos in images/originals/ named cover.jpg, inside.jpg and experience.jpg,
+Put your own photos in images/originals/ named cover.jpg, inside.jpg, middle.jpg and experience.jpg,
 then run:  python3 make-photos.py
 It writes images/cover.jpg, images/inside.jpg and images/experience.jpg, which the brochure uses.
 (Baking the fade into the photo keeps the PDF free of see-through effects, so it prints the same everywhere.)
@@ -11,7 +11,7 @@ CREAM = (251, 246, 236)
 GLOW = (246, 222, 172)
 DPI = 300
 # name: (width in, height in) of the photo area on the brochure
-SIZES = {'cover': (3.6875, 3.0), 'inside': (3.6875, 2.75), 'experience': (3.625, 2.0)}
+SIZES = {'cover': (3.6875, 3.0), 'inside': (3.6875, 2.75), 'experience': (3.625, 2.0), 'middle': (3.6875, 2.85)}
 here = os.path.dirname(os.path.abspath(__file__))
 
 def radial(w, h, inner, outer):
