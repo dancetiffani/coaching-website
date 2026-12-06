@@ -27,6 +27,12 @@
       <path d="M131 187 Q200 102 269 187" fill="none" stroke="#C29B4A" stroke-width="1.5" stroke-linecap="round"/>
       <path d="M20 150 H130 Q200 108 270 150 H400" fill="none" stroke="#1B2A47" stroke-width="4.5" stroke-linejoin="round"/>
       <path d="M120 151 H130 L132.5 190 H117.5 Z M270 151 H280 L282.5 190 H267.5 Z" fill="#1B2A47"/>
+      <!-- connection: gold threads from the loved one's hand, through the heart, to the family's hand -->
+      <g fill="none" stroke="#C29B4A" stroke-width="1.7" stroke-linecap="round">
+        <path d="M110 95.5 C126 64 152 42 180.5 40.5"/>
+        <path d="M229.5 40.5 C250 42 269 61 280.5 93"/>
+      </g>
+      <path transform="translate(205 45) scale(2.6)" d="M0 9 C-9 3.5 -11 -3 -7.5 -6.5 C-4.8 -9 -1.2 -8 0 -4.8 C1.2 -8 4.8 -9 7.5 -6.5 C11 -3 9 3.5 0 9 Z" fill="#C29B4A"/>
     <!-- older loved one (faces right): gently stooped, cane, reaching toward family -->
     <g fill="#1B2A47" transform="translate(92 147.6) scale(0.74)">
       <ellipse cx="3.2" cy="-76" rx="5.4" ry="6.8" transform="rotate(16 3.2 -76)"/>
@@ -74,7 +80,6 @@
   
     </g>
       </g>
-      <path d="M100 63 C91.5 57.6 89.8 50.6 94.2 48.4 C97 47 99.3 48.4 100 50.8 C100.7 48.4 103 47 105.8 48.4 C110.2 50.6 108.5 57.6 100 63 Z" fill="#C29B4A"/>
       <path d="M58 149 Q66 145.5 74 149 T90 149 T106 149 T122 149 T138 149" fill="none" stroke="#C29B4A" stroke-width="1" opacity="0.55"/>
     </g>
   </g>
