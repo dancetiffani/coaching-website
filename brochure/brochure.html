@@ -59,6 +59,9 @@ p{margin-bottom:8pt}
 .promise .item{display:flex;gap:10pt;margin-bottom:13pt}
 .promise .item svg{flex:0 0 22pt;height:22pt;margin-top:1pt}
 .promise .item p{color:var(--muted);font-size:9.5pt;margin:0}
+.good{margin-top:4pt;background:#F3EAD8;border-radius:5pt;padding:10pt 12pt 4pt}
+.good h3{font-size:12.5pt;margin-bottom:5pt}
+.good p{font-size:8.4pt;line-height:1.45;color:var(--ink);margin-bottom:6pt}
 .note{margin-top:auto;border-top:1px solid rgba(194,155,74,.55);padding-top:10pt;font-size:8pt;line-height:1.5;color:var(--muted);font-style:italic}
 
 /* Back panel: consultation (navy) */
@@ -87,8 +90,8 @@ p{margin-bottom:8pt}
 .inside-left .haze{margin-top:0;margin-bottom:6pt}
 .inside-left .haze img.photo{height:2.75in}
 .inside-left p.lead{font:500 13pt/1.45 var(--serif);color:var(--navy)}
-.inside-left .places{display:flex;justify-content:space-between;margin-top:auto;padding-top:12pt;border-top:1px solid rgba(194,155,74,.5)}
-.inside-left .places span{font:700 6.8pt/1.3 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--gold-ink);text-align:center;flex:1}
+.inside-left .places{display:grid;grid-template-columns:1fr 1fr 1fr;gap:9pt 6pt;margin-top:auto;padding-top:12pt;border-top:1px solid rgba(194,155,74,.5)}
+.inside-left .places span{font:700 6.5pt/1.35 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--gold-ink);text-align:center}
 
 .whatwe{background:var(--cream)}
 .whatwe .haze{margin-top:auto;margin-bottom:-0.5in}
@@ -142,6 +145,12 @@ p{margin-bottom:8pt}
       <svg viewBox="0 0 24 24" fill="none" stroke="#C29B4A" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.4"/><path d="M5.5 20 C5.5 15.6 8.4 13.2 12 13.2 C15.6 13.2 18.5 15.6 18.5 20"/><path d="M15.8 16.4 L17.4 18 L20.4 15"/></svg>
       <div><h3>Trusted &amp; Prepared</h3><p>Background-cleared, CPR-certified and fully insured, with a big heart to match.</p></div>
     </div>
+    <div class="good">
+      <h3>Good to Know</h3>
+      <p><strong>Your visit window.</strong> Visits happen within a <span style="white-space:nowrap">2-hour</span> window, planned around meals, therapy and naps and shared with you ahead of time.</p>
+      <p><strong>Plans change.</strong> Reschedule free with 24 hours&rsquo; notice.</p>
+      <p><strong>Facility closed?</strong> If an outbreak or lockdown closes the doors, we reschedule free or switch to a video check-in.</p>
+    </div>
     <p class="note">We provide companionship and connection, not medical or hands-on care. Any needs we notice are always shared with you and with facility staff.</p>
   </div>
 
@@ -191,7 +200,7 @@ p{margin-bottom:8pt}
     <p class="lead">Distance, work and life get in the way. Love doesn&rsquo;t.</p>
     <p>We become your trusted eyes, ears and friendly face, with regular in-person visits to your loved one in a nursing home, care home or hospital. You see them, hear from them and know how they&rsquo;re really doing.</p>
     <p><strong>Proudly serving Philadelphia and nearby.</strong></p>
-    <div class="places"><span>Nursing<br>Homes</span><span>Assisted<br>Living</span><span>Hospitals<br>&amp; Rehab</span></div>
+    <div class="places"><span>Nursing Homes</span><span>Assisted Living</span><span>Personal Care Homes</span><span>Rehab Centers</span><span>Hospitals</span><span>Memory Care</span></div>
   </div>
 
   <!-- Inside middle -->
