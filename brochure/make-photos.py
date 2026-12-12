@@ -11,7 +11,7 @@ CREAM = (251, 246, 236)
 GLOW = (246, 222, 172)
 DPI = 300
 # name: (width in, height in) of the photo area on the brochure
-SIZES = {'cover': (3.6875, 3.0), 'inside': (3.6875, 2.75), 'experience': (3.625, 2.1), 'middle': (3.6875, 2.85)}
+SIZES = {'cover': (3.6875, 3.0), 'inside': (3.6875, 2.15), 'experience': (3.625, 2.7), 'middle': (3.6875, 2.85)}
 here = os.path.dirname(os.path.abspath(__file__))
 
 def radial(w, h, inner, outer):
@@ -35,7 +35,7 @@ for name, (win, hin) in SIZES.items():
     canvas = Image.new('RGB', (W, H), CREAM)
     glow = Image.new('RGB', (W, H), GLOW)
     canvas = Image.composite(glow, canvas, radial(W, H, 0.55, 1.15).point(lambda v: int(v * 0.8)))
-    inner, outer = (0.8, 1.02) if name == 'experience' else (0.62, 0.98)  # wider clear area keeps the phone visible
+    inner, outer = (0.8, 1.02) if name == 'inside' else (0.62, 0.98)  # wider clear area keeps the phone visible
     canvas = Image.composite(photo, canvas, radial(W, H, inner, outer))
     canvas.save(os.path.join(here, 'images', name + '.jpg'), quality=90, dpi=(DPI, DPI))
     print('made images/%s.jpg' % name)
