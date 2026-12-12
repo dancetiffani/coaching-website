@@ -94,8 +94,11 @@ p{margin-bottom:8pt}
 .inside-left .places span{font:700 6.5pt/1.35 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--gold-ink);text-align:center}
 
 .whatwe{background:var(--cream)}
-.whatwe .haze{margin-top:auto;margin-bottom:-0.5in}
-.whatwe .haze img.photo{height:2.85in}
+.mary{margin:auto 0 0;display:flex;align-items:center;gap:16pt;padding-top:14pt;border-top:1px solid rgba(194,155,74,.5)}
+.mary img{width:1.35in;height:1.35in;border-radius:50%;object-fit:cover;border:2.5pt solid var(--gold-soft);display:block;flex:none}
+.mary figcaption{font:italic 500 17pt/1.2 var(--serif);color:var(--navy)}
+.mary small{display:block;margin-top:6pt;font:700 6.8pt/1.4 var(--sans);font-style:normal;letter-spacing:.22em;text-transform:uppercase;color:var(--gold-ink)}
+.whatwe li{padding:8pt 0}
 .whatwe ol{list-style:none;margin-top:4pt}
 .whatwe li{display:flex;gap:11pt;padding:6.5pt 0;border-bottom:1px solid rgba(194,155,74,.35)}
 .whatwe li:last-child{border-bottom:0}
@@ -213,10 +216,11 @@ p{margin-bottom:8pt}
       <li><span class="n">4</span><div><h3>Someone in Their Corner</h3><p>When something needs attention, we speak up.</p></div></li>
       <li><span class="n">5</span><div><h3>And So Much More&hellip;</h3><p>The best part is easier to share than to print. Call and we&rsquo;ll tell you everything.</p></div></li>
     </ol>
-    <div class="haze">
-      <!-- MIDDLE PHOTO: replace images/originals/middle.jpg, then run make-photos.py -->
-      <img class="photo" src="images/middle.jpg" alt="A smiling older loved one">
-    </div>
+    <figure class="mary">
+      <!-- MIDDLE PHOTO: images/mary-circle.jpg -->
+      <img src="images/mary-circle.jpg" alt="Aunt Mary, smiling">
+      <figcaption>Inspired by Aunt Mary<small>The heart behind every visit</small></figcaption>
+    </figure>
   </div>
 
   <!-- Inside right (tucks in when folded) -->
