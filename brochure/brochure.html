@@ -123,6 +123,14 @@ p{margin-bottom:8pt}
 .callout small{display:block;margin-top:5pt;font:700 6.8pt/1.4 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--gold-ink)}
 .creds{list-style:none;margin:12pt auto 0;padding:9pt 0 0;border-top:1px solid rgba(194,155,74,.45);max-width:2.9in}
 .creds li{font:700 6.6pt/1.9 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--navy)}
+/* Year-End Special starburst (solid colours only, prints cleanly) */
+.promo{position:absolute;top:4.83in;right:0.13in;width:1.28in;height:1.28in;z-index:4;transform:rotate(10deg)}
+.promo svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.promo-text{position:absolute;inset:0.2in 0.16in;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#1B2A47}
+.promo-text b{font:900 8.6pt/1 var(--sans);text-transform:uppercase;letter-spacing:.01em}
+.promo-text span{font:700 6.1pt/1.18 var(--sans);margin-top:3.5pt}
+.promo-text strong{font-weight:900;color:#B3261E}
+.promo-text em{font:italic 700 5.8pt/1.15 var(--sans);margin-top:3pt}
 </style>
 </head>
 <body>
@@ -176,6 +184,15 @@ p{margin-bottom:8pt}
 
   <!-- Front cover (right) -->
   <div class="panel w-full cover">
+    <!-- PROMO: Year-End Special starburst. Delete this whole block when the offer ends. -->
+    <div class="promo" role="note" aria-label="Year-end special: get one free connection with any package. Offer ends January 15, 2027.">
+      <svg viewBox="0 0 100 100" aria-hidden="true"><polygon points="50.0,1.0 55.8,9.4 63.8,3.0 67.0,12.7 76.5,8.8 76.8,19.0 87.0,17.9 84.5,27.8 94.6,29.6 89.3,38.4 98.5,43.0 91.0,50.0 98.5,57.0 89.3,61.6 94.6,70.4 84.5,72.2 87.0,82.1 76.8,81.0 76.5,91.2 67.0,87.3 63.8,97.0 55.8,90.6 50.0,99.0 44.2,90.6 36.2,97.0 33.0,87.3 23.5,91.2 23.2,81.0 13.0,82.1 15.5,72.2 5.4,70.4 10.7,61.6 1.5,57.0 9.0,50.0 1.5,43.0 10.7,38.4 5.4,29.6 15.5,27.8 13.0,17.9 23.2,19.0 23.5,8.8 33.0,12.7 36.2,3.0 44.2,9.4" transform="translate(1.6 1.8)" fill="#1B2A47"/><polygon points="50.0,1.0 55.8,9.4 63.8,3.0 67.0,12.7 76.5,8.8 76.8,19.0 87.0,17.9 84.5,27.8 94.6,29.6 89.3,38.4 98.5,43.0 91.0,50.0 98.5,57.0 89.3,61.6 94.6,70.4 84.5,72.2 87.0,82.1 76.8,81.0 76.5,91.2 67.0,87.3 63.8,97.0 55.8,90.6 50.0,99.0 44.2,90.6 36.2,97.0 33.0,87.3 23.5,91.2 23.2,81.0 13.0,82.1 15.5,72.2 5.4,70.4 10.7,61.6 1.5,57.0 9.0,50.0 1.5,43.0 10.7,38.4 5.4,29.6 15.5,27.8 13.0,17.9 23.2,19.0 23.5,8.8 33.0,12.7 36.2,3.0 44.2,9.4" fill="#FFD100" stroke="#1B2A47" stroke-width="1.1" stroke-linejoin="round"/></svg>
+      <div class="promo-text">
+        <b>Year-End Special!</b>
+        <span>Get one <strong>FREE</strong> connection with any package.</span>
+        <em>Offer ends<br>January&nbsp;15,&nbsp;2027.</em>
+      </div>
+    </div>
     <img class="seal" src="images/logo-icon.svg" alt="Check and Connect Family Services seal">
     <h1>Check and Connect<span class="sub">Family Services</span></h1>
     <div class="rule c"></div>
