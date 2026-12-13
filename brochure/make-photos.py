@@ -11,7 +11,7 @@ CREAM = (251, 246, 236)
 GLOW = (246, 222, 172)
 DPI = 300
 # name: (width in, height in) of the photo area on the brochure
-SIZES = {'cover': (3.6875, 3.0), 'inside': (3.6875, 2.15), 'experience': (3.625, 2.7)}
+SIZES = {'cover': (3.6875, 2.75), 'inside': (3.6875, 2.15), 'experience': (3.625, 2.7)}
 here = os.path.dirname(os.path.abspath(__file__))
 
 def radial(w, h, inner, outer):
