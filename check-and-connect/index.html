@@ -237,6 +237,16 @@ header nav a:hover::after,header nav a.on::after{transform:scaleX(1)}
 .visit-words svg{width:6cqw;height:6cqw;color:var(--gold);margin-bottom:2.5cqw}
 .visit-words span{display:block;font:500 2.7cqw/1.3 var(--sans);font-style:normal;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-ink);margin-bottom:2.6cqw}
 
+.ref{display:flex;align-items:center;gap:22px;margin-top:26px;padding-top:24px;border-top:1px solid rgba(201,162,75,.4)}
+.phone{flex:none;width:118px;padding:6px;border-radius:20px;background:var(--navy-deep);
+  box-shadow:inset 0 0 0 1.5px var(--gold),0 14px 26px -14px rgba(60,38,10,.55)}
+.phone img{width:100%;height:auto;aspect-ratio:400/732;object-fit:cover;border-radius:14px}
+.exp .ref-text p{font:italic 400 1.08rem/1.45 var(--serif);color:var(--ink);margin:6px 0 10px}
+.ref-text small{font:500 .68rem/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--gold-ink)}
+.ref-text a{font:600 .8rem/1.4 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--gold-ink);text-decoration:none;border-bottom:1px solid var(--gold)}
+@media(max-width:860px){.ref{text-align:left}}
+@media(max-width:420px){.phone{width:96px}}
+
 /* ---------- CARE PLANS ---------- */
 .plans{background:var(--navy-deep);color:#D9DCE4}
 .plans h2{color:var(--cream)}
@@ -390,6 +400,14 @@ footer .gold{width:40px;height:1px;background:var(--gold);margin:22px auto}
           <h2>We bring the family to them.</h2>
           <p>During our visits we help your loved one call and video-chat with the people they love, so you can see them, hear them and share the moment, wherever life takes you.</p>
           <p>Every visit is treated like a visit with our own family.</p>
+          <div class="ref">
+            <div class="phone"><img loading="lazy" decoding="async" src="images/video-chat.jpg" width="400" height="732" alt="A smiling family member video-chatting from far away with her loved one during a visit"></div>
+            <div class="ref-text">
+              <small>Real moment</small>
+              <p>Family across the miles, face to face, smiling together on a video chat during a visit.</p>
+              <a href="#contact" data-calendly>Book a connection for the one you love &rarr;</a>
+            </div>
+          </div>
         </div>
       </div>
       <div class="row flip reveal">
