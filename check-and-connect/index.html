@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Check and Connect Family Services | Your bridge to the ones you love</title>
-<meta name="description" content="Friendly, regular check-in visits and video calls for your loved one in a nursing home, care home or hospital. Based in Greater Philadelphia, serving Philadelphia, Delaware and New Jersey. Call 215.791.9790 for a free 15-minute call.">
+<meta name="description" content="Friendly, regular check-in visits and video calls for your loved one in a nursing home, care home or hospital. Based in Greater Philadelphia, serving Philadelphia, Delaware and New Jersey. Call 215.791.9790 for a free 10-minute call.">
 <meta name="theme-color" content="#1F2F4D">
 <link rel="icon" type="image/svg+xml" href="images/icon.svg">
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
@@ -68,46 +68,76 @@ header nav a:hover{opacity:1;color:var(--gold-ink)}
 @media(max-width:520px){.brand span{display:none}}
 
 /* ---------- HERO ---------- */
-.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:center;overflow:hidden;background:var(--cream);padding:0}
-.hero-photo{position:absolute;top:0;right:0;bottom:0;width:66%;
-  -webkit-mask-image:linear-gradient(to right,transparent 0%,rgba(0,0,0,.35) 18%,#000 50%);
-          mask-image:linear-gradient(to right,transparent 0%,rgba(0,0,0,.35) 18%,#000 50%)}
-.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:62% 40%}
-.hero-glow{position:absolute;inset:0;pointer-events:none;
-  background:
-    radial-gradient(ellipse 48% 62% at 27% 50%, rgba(255,251,242,.98) 0%, rgba(251,246,236,.9) 40%, rgba(251,246,236,.45) 68%, rgba(251,246,236,0) 100%),
-    radial-gradient(ellipse 40% 50% at 30% 42%, rgba(255,233,190,.45) 0%, rgba(255,233,190,0) 70%)}
-.hero-content{position:relative;z-index:2;width:100%;padding-top:120px;padding-bottom:180px}
-.hero-text{max-width:560px;text-align:center}
-.hero-text .seal{width:118px;height:118px;margin:0 auto 22px}
-.hero h1{font-size:clamp(2.8rem,6vw,5.1rem);font-weight:500}
-.hero h1 .sub{display:block;font:500 clamp(.82rem,1.3vw,1rem)/1 var(--sans);letter-spacing:.42em;text-transform:uppercase;color:var(--gold-ink);margin-top:20px}
-.hero .tagline{font:italic 400 clamp(1.3rem,2.2vw,1.65rem)/1.45 var(--serif);color:var(--ink);max-width:24em;margin:0 auto 34px}
-.hero-band{position:absolute;left:0;right:0;bottom:-1px;z-index:3;line-height:0}
-.hero-band svg{width:100%;height:clamp(70px,10vw,140px);display:block}
-@media(max-width:860px){
-  .hero{align-items:flex-end}
-  .hero-photo{width:100%;height:52%;bottom:auto;
-    -webkit-mask-image:linear-gradient(to bottom,#000 50%,transparent 100%);mask-image:linear-gradient(to bottom,#000 50%,transparent 100%)}
-  .hero-photo img{object-position:60% 35%}
-  .hero-glow{background:radial-gradient(ellipse 95% 48% at 50% 70%, rgba(255,251,242,.98) 0%, rgba(251,246,236,.88) 50%, rgba(251,246,236,0) 100%)}
-  .hero-content{padding-top:40vh;padding-bottom:120px}
-  .hero-text{margin:0 auto}
-  .hero-text .seal{width:84px;height:84px}
+.hero{position:relative;background:
+    radial-gradient(ellipse 60% 70% at 22% 45%, rgba(255,240,210,.55) 0%, rgba(251,246,236,0) 70%), var(--cream);
+  padding:clamp(120px,14vh,150px) 0 clamp(120px,13vw,190px);overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(40px,6vw,84px);align-items:center}
+.hero-text{text-align:left}
+.hero .eyebrow{margin-bottom:22px}
+.hero h1{font-size:clamp(2.7rem,5.4vw,4.6rem);font-weight:500;letter-spacing:-.005em}
+.hero h1 em{font-style:italic;color:var(--gold-ink)}
+.hero .tagline{font:italic 400 clamp(1.3rem,2vw,1.6rem)/1.45 var(--serif);color:var(--navy);margin-top:26px}
+.hero .what{font-size:1.02rem;color:var(--muted);max-width:30em;margin-top:12px}
+.hero .btns{justify-content:flex-start;margin-top:34px}
+.hero .btns .btn{padding:19px 24px;letter-spacing:.1em}
+
+/* "Now Welcoming New Families" badge */
+.badge{display:inline-flex;flex-direction:column;align-items:flex-start;gap:10px;margin-top:26px;text-decoration:none;
+  opacity:0;transform:translateY(8px);animation:badgeIn .9s ease-out .35s forwards}
+.badge .pill{display:inline-flex;align-items:center;gap:10px;padding:12px 24px 12px 18px;border-radius:999px;
+  background:linear-gradient(135deg,#E6C77F 0%,#D2AE5C 55%,#C29A43 100%);color:var(--navy-deep);
+  font:600 .84rem/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;border:1px solid rgba(255,255,255,.45);
+  box-shadow:0 0 0 0 rgba(201,162,75,.45),0 10px 26px -14px rgba(138,106,34,.8);
+  animation:badgeGlow 3.6s ease-in-out 1.4s infinite;transition:transform .25s ease}
+.badge .pill svg{width:16px;height:16px;flex:none}
+.badge .pill .spark{width:15px;height:15px;opacity:.8}
+.badge small{font:400 .95rem/1.5 var(--sans);color:var(--ink);max-width:29em;padding-left:6px}
+.badge small u{text-decoration:none;border-bottom:1px solid var(--gold);color:var(--gold-ink);font-weight:500}
+.badge:hover .pill{transform:translateY(-2px)}
+@keyframes badgeIn{to{opacity:1;transform:none}}
+@keyframes badgeGlow{0%,100%{box-shadow:0 0 0 0 rgba(201,162,75,0),0 10px 26px -14px rgba(138,106,34,.8)}
+  50%{box-shadow:0 0 0 7px rgba(201,162,75,.16),0 0 26px 4px rgba(226,194,122,.45)}}
+@media(prefers-reduced-motion:reduce){.badge{animation:none;opacity:1;transform:none}.badge .pill{animation:none}}
+
+/* Framed main photo: thin gold frame, soft drop shadow, no fades */
+.hero-photo{position:relative;justify-self:end;width:100%;max-width:560px}
+.frame{position:relative;margin:0;padding:10px;background:#FFFDF8;border:1.5px solid var(--gold);
+  box-shadow:0 34px 60px -28px rgba(22,35,59,.55),0 8px 18px -10px rgba(22,35,59,.25)}
+.frame img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:58% 40%;outline:1px solid rgba(201,162,75,.6);outline-offset:-1px}
+.hero-band{position:absolute;left:0;right:0;bottom:-1px;z-index:1;line-height:0}
+.hero-band svg{width:100%;height:clamp(60px,9vw,130px);display:block}
+.hero .wrap{position:relative;z-index:2}
+
+@media(max-width:900px){
+  .hero{padding-top:104px}
+  .hero .eyebrow{letter-spacing:.2em;font-size:.7rem;line-height:1.5}
+  .hero-grid{grid-template-columns:1fr;gap:46px}
+  .hero-text{text-align:center}
+  .hero .what{margin-left:auto;margin-right:auto}
+  .hero .btns{justify-content:center}
+  .badge{align-items:center}
+  .badge small{text-align:center;padding-left:0}
+  .hero-photo{justify-self:center;max-width:460px}
+  .frame{padding:8px}
+  .frame img{aspect-ratio:1/1}
+}
+@media(max-width:420px){
+  .badge .pill{font-size:.74rem;letter-spacing:.12em;padding:11px 18px 11px 14px}
+  .hero .btns .btn{width:100%;justify-content:center}
 }
 
-/* ---------- YEAR-END SPECIAL ---------- */
-.promo{position:absolute;z-index:4;right:clamp(16px,6vw,90px);top:clamp(110px,18vh,170px);width:clamp(170px,17vw,215px);aspect-ratio:1;transform:rotate(4deg)}
+/* ---------- YEAR-END SPECIAL (sits on the photo frame corner) ---------- */
+.promo{position:absolute;z-index:4;right:-34px;top:-40px;width:clamp(150px,14vw,190px);aspect-ratio:1;transform:rotate(4deg)}
 .promo svg{position:absolute;inset:0;width:100%;height:100%;display:block}
 .promo div{position:absolute;inset:15% 12%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#1B2A47;line-height:1.15}
-.promo b{font:800 1.12rem/1 var(--sans);text-transform:uppercase}
-.promo span{font:600 .78rem/1.2 var(--sans);margin-top:5px}
-.promo strong{font:800 1.02rem/1 var(--sans);color:#E3000F}
-.promo em{font:italic 600 .72rem/1.15 var(--sans);margin-top:5px}
-.promo i{font:italic 400 .62rem/1.1 var(--sans);margin-top:3px}
-@media(max-width:860px){.promo{top:92px;bottom:auto;right:10px;width:136px}
-  .promo b{font-size:.8rem}.promo span{font-size:.56rem;margin-top:3px}.promo strong{font-size:.74rem}.promo em{font-size:.54rem;margin-top:3px}.promo i{font-size:.5rem}}
-
+.promo b{font:800 1rem/1 var(--sans);text-transform:uppercase}
+.promo span{font:600 .7rem/1.2 var(--sans);margin-top:5px}
+.promo strong{font:800 .94rem/1 var(--sans);color:#E3000F}
+.promo em{font:italic 600 .66rem/1.15 var(--sans);margin-top:5px}
+.promo i{font:italic 400 .58rem/1.1 var(--sans);margin-top:3px}
+@media(max-width:1240px){.promo{right:-14px}}
+@media(max-width:900px){.promo{top:-34px;right:-10px;width:138px}
+  .promo b{font-size:.8rem}.promo span{font-size:.57rem;margin-top:3px}.promo strong{font-size:.76rem}.promo em{font-size:.55rem;margin-top:3px}.promo i{font-size:.5rem}}
 /* ---------- WHEN YOU CAN'T BE THERE ---------- */
 .intro{background:var(--navy);color:#E9E3D6;padding:80px 0 110px}
 .intro h2{color:var(--cream);font-size:clamp(2.2rem,4.4vw,3.5rem);font-weight:400}
@@ -213,34 +243,39 @@ footer .gold{width:40px;height:1px;background:var(--gold);margin:22px auto}
 
   <!-- ================= HERO ================= -->
   <section class="hero">
-    <div class="hero-photo">
-      <img src="images/hero.jpg" alt="A young woman and an older gentleman laughing together over a photo album">
-    </div>
-    <div class="hero-glow"></div>
+    <div class="wrap hero-grid">
+      <div class="hero-text">
+        <span class="eyebrow">Check and Connect Family Services</span>
+        <h1>When you can&rsquo;t be there, <em>we are.</em></h1>
 
-    <!-- YEAR-END SPECIAL (hides itself after January 3, 2027) -->
-    <aside class="promo" data-ends="2027-01-03" aria-label="Year-End Special: Ask how you can get one free connection with your loved one. Offer ends January 3, 2027. Restrictions apply.">
-      <svg viewBox="0 0 100 100" aria-hidden="true"><polygon points="50.0,1.0 55.8,9.4 63.8,3.0 67.0,12.7 76.5,8.8 76.8,19.0 87.0,17.9 84.5,27.8 94.6,29.6 89.3,38.4 98.5,43.0 91.0,50.0 98.5,57.0 89.3,61.6 94.6,70.4 84.5,72.2 87.0,82.1 76.8,81.0 76.5,91.2 67.0,87.3 63.8,97.0 55.8,90.6 50.0,99.0 44.2,90.6 36.2,97.0 33.0,87.3 23.5,91.2 23.2,81.0 13.0,82.1 15.5,72.2 5.4,70.4 10.7,61.6 1.5,57.0 9.0,50.0 1.5,43.0 10.7,38.4 5.4,29.6 15.5,27.8 13.0,17.9 23.2,19.0 23.5,8.8 33.0,12.7 36.2,3.0 44.2,9.4" transform="translate(1.6 1.8)" fill="#1B2A47"/><polygon points="50.0,1.0 55.8,9.4 63.8,3.0 67.0,12.7 76.5,8.8 76.8,19.0 87.0,17.9 84.5,27.8 94.6,29.6 89.3,38.4 98.5,43.0 91.0,50.0 98.5,57.0 89.3,61.6 94.6,70.4 84.5,72.2 87.0,82.1 76.8,81.0 76.5,91.2 67.0,87.3 63.8,97.0 55.8,90.6 50.0,99.0 44.2,90.6 36.2,97.0 33.0,87.3 23.5,91.2 23.2,81.0 13.0,82.1 15.5,72.2 5.4,70.4 10.7,61.6 1.5,57.0 9.0,50.0 1.5,43.0 10.7,38.4 5.4,29.6 15.5,27.8 13.0,17.9 23.2,19.0 23.5,8.8 33.0,12.7 36.2,3.0 44.2,9.4" fill="#FFD100" stroke="#1B2A47" stroke-width="1.1" stroke-linejoin="round"/></svg>
-      <div aria-hidden="true">
-        <b>Year-End Special!</b>
-        <span>Ask how you can get one <strong>FREE</strong> connection with your loved one!</span>
-        <em>Offer ends Jan.&nbsp;3,&nbsp;2027.</em>
-        <i>Restrictions apply.</i>
-      </div>
-    </aside>
+        <!-- Announcement badge: opens your booking calendar in a new tab -->
+        <a class="badge" href="#contact" data-calendly>
+          <span class="pill"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 20.6l-1.3-1.2C5.9 15 3 12.4 3 9.1 3 6.4 5.1 4.3 7.8 4.3c1.5 0 3 .7 4.2 1.9 1.2-1.2 2.7-1.9 4.2-1.9C18.9 4.3 21 6.4 21 9.1c0 3.3-2.9 5.9-7.7 10.3z"/></svg>Now Welcoming New Families<svg class="spark" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1.5c.6 4.9 2.6 7.4 7.5 8.5-4.9 1.1-6.9 3.6-7.5 8.5-.6-4.9-2.6-7.4-7.5-8.5 4.9-1.1 6.9-3.6 7.5-8.5z"/><circle cx="19.5" cy="19.5" r="1.6" fill="currentColor"/></svg></span>
+          <small>We&rsquo;d love to meet you and your loved one. <u>Book your free <span style="white-space:nowrap">10-minute</span> call today.</u></small>
+        </a>
 
-    <div class="hero-content">
-      <div class="wrap">
-        <div class="hero-text">
-          <img class="seal" src="images/logo.svg" alt="Check and Connect Family Services seal">
-          <h1>Check and Connect<span class="sub">Family Services</span></h1>
-          <div class="rule"></div>
-          <p class="tagline">Your bridge to staying connected with the ones you love</p>
-          <div class="btns">
-            <a class="btn" href="tel:+12157919790">Call 215.791.9790</a>
-            <a class="btn ghost" href="#contact">Free 15-Minute Call</a>
-          </div>
+        <p class="tagline">Your bridge to staying connected with the ones you love.</p>
+        <p class="what">A non-medical companion service for seniors whose families live far away or can&rsquo;t visit as often as they&rsquo;d like.</p>
+        <div class="btns">
+          <a class="btn" href="#contact" data-calendly>Book a Free 10-Minute Call</a>
+          <a class="btn ghost" href="tel:+12157919790">Call 215.791.9790</a>
         </div>
+      </div>
+
+      <div class="hero-photo">
+        <figure class="frame">
+          <img src="images/hero.jpg" alt="A young woman and an older gentleman laughing together over a photo album">
+        </figure>
+        <!-- YEAR-END SPECIAL (hides itself after January 3, 2027) -->
+        <aside class="promo" data-ends="2027-01-03" aria-label="Year-End Special: Ask how you can get one free connection with your loved one. Offer ends January 3, 2027. Restrictions apply.">
+          <svg viewBox="0 0 100 100" aria-hidden="true"><polygon points="50.0,1.0 55.8,9.4 63.8,3.0 67.0,12.7 76.5,8.8 76.8,19.0 87.0,17.9 84.5,27.8 94.6,29.6 89.3,38.4 98.5,43.0 91.0,50.0 98.5,57.0 89.3,61.6 94.6,70.4 84.5,72.2 87.0,82.1 76.8,81.0 76.5,91.2 67.0,87.3 63.8,97.0 55.8,90.6 50.0,99.0 44.2,90.6 36.2,97.0 33.0,87.3 23.5,91.2 23.2,81.0 13.0,82.1 15.5,72.2 5.4,70.4 10.7,61.6 1.5,57.0 9.0,50.0 1.5,43.0 10.7,38.4 5.4,29.6 15.5,27.8 13.0,17.9 23.2,19.0 23.5,8.8 33.0,12.7 36.2,3.0 44.2,9.4" transform="translate(1.6 1.8)" fill="#1B2A47"/><polygon points="50.0,1.0 55.8,9.4 63.8,3.0 67.0,12.7 76.5,8.8 76.8,19.0 87.0,17.9 84.5,27.8 94.6,29.6 89.3,38.4 98.5,43.0 91.0,50.0 98.5,57.0 89.3,61.6 94.6,70.4 84.5,72.2 87.0,82.1 76.8,81.0 76.5,91.2 67.0,87.3 63.8,97.0 55.8,90.6 50.0,99.0 44.2,90.6 36.2,97.0 33.0,87.3 23.5,91.2 23.2,81.0 13.0,82.1 15.5,72.2 5.4,70.4 10.7,61.6 1.5,57.0 9.0,50.0 1.5,43.0 10.7,38.4 5.4,29.6 15.5,27.8 13.0,17.9 23.2,19.0 23.5,8.8 33.0,12.7 36.2,3.0 44.2,9.4" fill="#FFD100" stroke="#1B2A47" stroke-width="1.1" stroke-linejoin="round"/></svg>
+          <div aria-hidden="true">
+            <b>Year-End Special!</b>
+            <span>Ask how you can get one <strong>FREE</strong> connection with your loved one!</span>
+            <em>Offer ends Jan.&nbsp;3,&nbsp;2027.</em>
+            <i>Restrictions apply.</i>
+          </div>
+        </aside>
       </div>
     </div>
 
@@ -255,8 +290,8 @@ footer .gold{width:40px;height:1px;background:var(--gold);margin:22px auto}
   <!-- ================= WHEN YOU CAN'T BE THERE ================= -->
   <section class="intro center">
     <div class="wrap reveal">
-      <h2>When You Can&rsquo;t Be There, We Can.</h2>
-      <p class="lead">Distance, work and life get in the way. Love doesn&rsquo;t.</p>
+      <h2>Distance, Work and Life Get in the Way.</h2>
+      <p class="lead">Love doesn&rsquo;t.</p>
       <div class="rule"></div>
       <p class="body">We become your trusted eyes, ears and friendly face, with regular in-person visits to your loved one in a nursing home, care home or hospital, so you always know how they&rsquo;re really doing.</p>
       <p class="serve">Proudly serving Philadelphia, Delaware and New Jersey.</p>
@@ -348,12 +383,13 @@ footer .gold{width:40px;height:1px;background:var(--gold);margin:22px auto}
   <section class="contact center" id="contact">
     <div class="wrap reveal">
       <span class="eyebrow">Let&rsquo;s Get Acquainted</span>
-      <h2 class="big">Start With a Free 15-Minute Call</h2>
+      <h2 class="big">Start With a Free 10-Minute Call</h2>
       <div class="rule"></div>
       <p class="lead">Tell us about your loved one. We&rsquo;ll listen, share exactly how it works and help you find the right plan. No pressure, just a friendly conversation.</p>
       <div class="btns">
-        <a class="btn" href="tel:+12157919790">Call 215.791.9790</a>
-        <a class="btn ghost" href="mailto:CheckandconnectFS@gmail.com?subject=Free%2015-minute%20call">Email Us</a>
+        <a class="btn" href="#contact" data-calendly>Book Your Free Call</a>
+        <a class="btn ghost" href="tel:+12157919790">Call 215.791.9790</a>
+        <a class="btn ghost" href="mailto:CheckandconnectFS@gmail.com?subject=Free%2010-minute%20call">Email Us</a>
       </div>
       <div class="details">
         <div><small>Telephone</small><a href="tel:+12157919790">215.791.9790</a></div>
@@ -384,6 +420,15 @@ footer .gold{width:40px;height:1px;background:var(--gold);margin:22px auto}
 
 <script>
 {
+  // ===== BOOKING LINK =====
+  // Paste your Calendly link between the quotes, e.g. 'https://calendly.com/your-name/10min'.
+  // Every "Book" button and the "Now Welcoming New Families" badge will then open it in a new tab.
+  // Until it's set, those buttons scroll down to the contact section instead.
+  const CALENDLY_URL = '';
+  if (CALENDLY_URL) document.querySelectorAll('[data-calendly]').forEach(a => {
+    a.href = CALENDLY_URL; a.target = '_blank'; a.rel = 'noopener';
+  });
+
   const check = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M7 12.5l3.2 3.2L17.2 8.6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
   const tick = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 
