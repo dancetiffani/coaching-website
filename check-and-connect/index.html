@@ -10,7 +10,7 @@
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600;800&family=Pinyon+Script&display=swap" rel="stylesheet">
 <!--
   EASY EDITS
   - Phone / email: search for "215.791.9790" and "CheckandconnectFS@gmail.com".
@@ -173,6 +173,40 @@ header nav a:hover{opacity:1;color:var(--gold-ink)}
 @media(max-width:860px){.exp .row{grid-template-columns:1fr;gap:40px}.exp .row.flip .pic{order:0}}
 @media(max-width:460px){.exp .places{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
+/* ---------- OUR STORY ---------- */
+.story{background:#FFFDF8;border-top:1px solid rgba(201,162,75,.25);border-bottom:1px solid rgba(201,162,75,.25)}
+.story-grid{display:grid;grid-template-columns:minmax(0,380px) 1fr;gap:clamp(40px,6vw,90px);align-items:start}
+.story-photo{position:sticky;top:40px}
+.story-photo .frame{padding:10px}
+.story-photo .ph{aspect-ratio:4/5;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;
+  background:linear-gradient(160deg,#F7EFDF,#EFE3CB);outline:1px solid rgba(201,162,75,.6);outline-offset:-1px;color:var(--gold-ink)}
+.story-photo .ph svg{width:38%;height:auto;opacity:.55}
+.story-photo .ph small{font:500 .7rem/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;opacity:.8}
+.story-text h2{font-size:clamp(2.3rem,4.2vw,3.3rem);font-weight:400;margin-top:14px}
+.story-text .rule{margin:22px 0 26px}
+.story-text .open{font:italic 400 clamp(1.35rem,2.2vw,1.7rem)/1.4 var(--serif);color:var(--navy);margin-bottom:22px}
+.story-text p{color:var(--ink);margin-bottom:18px}
+.story-text .key{font:500 clamp(1.25rem,2vw,1.5rem)/1.4 var(--serif);color:var(--navy);padding-left:18px;border-left:2px solid var(--gold);margin:26px 0}
+.story-text .sign{font:400 clamp(2.1rem,4vw,2.8rem)/1.1 'Pinyon Script', 'Snell Roundhand', cursive;color:var(--gold-ink);margin:30px 0 4px}
+.story-text .sign-role{font:500 .74rem/1.4 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--muted)}
+.story-creds{display:flex;flex-wrap:wrap;gap:8px 0;margin-top:30px;padding-top:22px;border-top:1px solid rgba(201,162,75,.35);
+  font:500 .78rem/1.4 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--navy)}
+.story-creds span:not(:last-child)::after{content:"\00B7";color:var(--gold);margin:0 12px}
+@media(max-width:900px){
+  .story-grid{grid-template-columns:1fr}
+  .story-photo{position:static;max-width:320px;margin:0 auto}
+  .story-text{text-align:center}
+  .story-text .rule{margin:22px auto 26px}
+  .story-text .key{border-left:0;padding-left:0;border-top:1px solid var(--gold);border-bottom:1px solid var(--gold);padding:14px 0}
+  .story-creds{justify-content:center}
+  .story-photo{max-width:250px}
+  .story-text .eyebrow{letter-spacing:.18em;font-size:.7rem;line-height:1.5}
+}
+@media(max-width:560px){
+  .story-creds{flex-direction:column;align-items:center;gap:6px}
+  .story-creds span::after{display:none}
+}
+
 /* ---------- CARE PLANS ---------- */
 .plans{background:var(--navy-deep);color:#D9DCE4}
 .plans h2{color:var(--cream)}
@@ -231,6 +265,7 @@ footer .gold{width:40px;height:1px;background:var(--gold);margin:22px auto}
     <a class="brand" href="#top"><img src="images/logo.svg" alt=""><span>Check and Connect</span></a>
     <nav>
       <a href="#why">Why Us</a>
+      <a href="#story">Our Story</a>
       <a href="#plans">Care Plans</a>
       <a href="#promise">Our Promise</a>
       <a href="#contact">Contact</a>
@@ -328,6 +363,36 @@ footer .gold{width:40px;height:1px;background:var(--gold);margin:22px auto}
           <p>We visit wherever they live:</p>
           <div class="places" id="places"></div>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= OUR STORY ================= -->
+  <section class="story" id="story">
+    <div class="wrap story-grid">
+      <div class="story-photo reveal">
+        <!-- HEADSHOT: replace the placeholder <div class="ph">...</div> with
+             <img src="images/headshot.jpg" alt="Tiffani Dance, Founder and Family Liaison" style="width:100%;aspect-ratio:4/5;object-fit:cover"> -->
+        <figure class="frame">
+          <div class="ph" role="img" aria-label="Headshot coming soon">
+            <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="32" cy="24" r="11"/><path d="M12 56c2-11 10-17 20-17s18 6 20 17"/></svg>
+            <small>Photo coming soon</small>
+          </div>
+        </figure>
+      </div>
+
+      <div class="story-text reveal">
+        <span class="eyebrow">The Heart Behind Check and Connect</span>
+        <h2>Our Story</h2>
+        <div class="rule"></div>
+        <p class="open">I know what it means to want to be there for the people you love.</p>
+        <p>For more than 10 years, I&rsquo;ve been visiting and checking on my Aunt Mary. I also spent three years caring for my father, my aunt and my mother. Through it all, I learned that time with our loved ones is precious, and that showing up isn&rsquo;t always easy. Careers, children and everyday responsibilities pull us in every direction, even when our hearts want to be by their side.</p>
+        <p class="key">That&rsquo;s why I started Check and Connect Family Services.</p>
+        <p>When you can&rsquo;t be there, I will. I bring a warm, cheerful face to your loved one, so they feel valued, celebrated and never forgotten. And I bring that connection back to you, with updates, photos and moments that let you know they&rsquo;re okay.</p>
+        <p>I offer every family the same care and heart I gave my own.</p>
+        <p class="sign">&mdash; Tiffani Dance</p>
+        <p class="sign-role">Founder &amp; Family Liaison</p>
+        <div class="story-creds"><span>15+ Years of Experience</span><span>CPR Certified</span><span>FBI &amp; Background Cleared</span></div>
       </div>
     </div>
   </section>
