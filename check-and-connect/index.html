@@ -273,6 +273,24 @@ header nav a:hover::after,header nav a.on::after{transform:scaleX(1)}
 .note{max-width:44em;margin:46px auto 0;font-style:italic;color:var(--muted);font-size:.95rem;text-align:center;border-top:1px solid rgba(201,162,75,.5);padding-top:22px}
 
 /* ---------- CONTACT ---------- */
+/* Contact form */
+.msg-form{max-width:680px;margin:56px auto 10px;padding:clamp(26px,5vw,44px);text-align:left;background:var(--cream);color:var(--ink);
+  border:1px solid var(--gold);border-radius:6px;box-shadow:0 30px 60px -30px rgba(0,0,0,.55)}
+.msg-form h3{font-size:clamp(1.8rem,3vw,2.2rem);font-weight:500;text-align:center}
+.msg-form .form-note{text-align:center;color:var(--muted);font-size:1rem;margin:8px 0 26px}
+.msg-form label{display:block;font:600 .74rem/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--gold-ink);margin-bottom:18px}
+.msg-form input,.msg-form textarea{display:block;width:100%;margin-top:9px;padding:14px 16px;font:400 1rem/1.5 var(--sans);color:var(--ink);
+  background:#FFFDF8;border:1px solid rgba(201,162,75,.6);border-radius:4px;letter-spacing:0;text-transform:none}
+.msg-form textarea{resize:vertical;min-height:130px}
+.msg-form input:focus,.msg-form textarea:focus{outline:none;border-color:var(--gold-ink);box-shadow:0 0 0 3px rgba(201,162,75,.25)}
+.msg-form ::placeholder{color:#9AA0AE}
+.msg-form .two{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
+.msg-form .btn{width:100%;justify-content:center;border:0;cursor:pointer;margin-top:6px}
+.msg-form .btn[disabled]{opacity:.6;cursor:wait}
+.form-status{text-align:center;margin-top:14px;font-size:1rem;min-height:1.5em}
+.form-status.ok{color:#2E6B3F}.form-status.err{color:#A3271C}
+.hp{position:absolute!important;left:-9999px;width:1px;height:1px;opacity:0}
+@media(max-width:560px){.msg-form .two{grid-template-columns:1fr}}
 .contact{background:var(--navy);color:#D9DCE4}
 .contact h2{color:var(--cream)}
 .contact .eyebrow{color:var(--gold-soft)}
@@ -515,6 +533,23 @@ footer .gold{width:40px;height:1px;background:var(--gold);margin:22px auto}
         <a class="btn ghost" href="tel:+12157919790">Call 215.791.9790</a>
         <a class="btn ghost" href="mailto:CheckandconnectFS@gmail.com?subject=Free%2010-minute%20call">Email Us</a>
       </div>
+      <!-- CONTACT FORM: messages are delivered to CheckandconnectFS@gmail.com by FormSubmit (formsubmit.co).
+           The very first message sends a one-time "Activate form" email to that inbox. Click it once, and every message after that arrives normally. -->
+      <form class="msg-form" id="msg-form" action="https://formsubmit.co/CheckandconnectFS@gmail.com" method="POST">
+        <h3>Send Us a Message</h3>
+        <p class="form-note">Have a question? Write to us here and we&rsquo;ll get back to you soon.</p>
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <div class="two">
+          <label>Your Name<input type="text" name="name" required autocomplete="name" maxlength="80"></label>
+          <label>Your Email<input type="email" name="email" required autocomplete="email" maxlength="120"></label>
+        </div>
+        <label>Subject<input type="text" name="_subject" required maxlength="120" placeholder="e.g. Visits for my mother"></label>
+        <label>Message<textarea name="message" required rows="5" maxlength="1500" placeholder="Tell us a little about your loved one and how we can help."></textarea></label>
+        <button class="btn" type="submit">Send Message</button>
+        <p class="form-status" role="status" aria-live="polite"></p>
+      </form>
       <div class="details">
         <div><small>Telephone</small><a href="tel:+12157919790">215.791.9790</a></div>
         <div><small>Email</small><a href="mailto:CheckandconnectFS@gmail.com">CheckandconnectFS@gmail.com</a></div>
@@ -607,6 +642,30 @@ footer .gold{width:40px;height:1px;background:var(--gold);margin:22px auto}
     const [y, m, d] = promo.dataset.ends.split('-').map(Number);
     if (new Date() > new Date(y, m - 1, d, 23, 59, 59)) promo.remove();
   }
+
+
+  // Contact form: send without leaving the page
+  const form = document.getElementById('msg-form');
+  if (form) form.addEventListener('submit', async e => {
+    e.preventDefault();
+    const status = form.querySelector('.form-status'), btn = form.querySelector('button');
+    if (form._honey.value) return;
+    btn.disabled = true; btn.textContent = 'Sending\u2026'; status.className = 'form-status'; status.textContent = '';
+    try {
+      const r = await fetch('https://formsubmit.co/ajax/CheckandconnectFS@gmail.com', {
+        method: 'POST', headers: {'Content-Type': 'application/json', 'Accept': 'application/json'},
+        body: JSON.stringify(Object.fromEntries(new FormData(form)))
+      });
+      const d = await r.json().catch(() => ({}));
+      if (!r.ok || d.success === 'false' || d.success === false) throw new Error();
+      form.reset(); status.className = 'form-status ok';
+      status.textContent = 'Thank you! Your message is on its way. We\u2019ll be in touch soon.';
+    } catch {
+      status.className = 'form-status err';
+      status.innerHTML = 'Sorry, your message didn\u2019t send. Please email us at <a href="mailto:CheckandconnectFS@gmail.com">CheckandconnectFS@gmail.com</a> or call 215.791.9790.';
+    }
+    btn.disabled = false; btn.textContent = 'Send Message';
+  });
 
   document.getElementById('yr').textContent = new Date().getFullYear();
 
