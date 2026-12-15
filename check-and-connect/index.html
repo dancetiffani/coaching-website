@@ -26,7 +26,7 @@
   --sans:'Jost', system-ui, -apple-system, 'Segoe UI', sans-serif;
 }
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:20px}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
 body{margin:0;background:var(--cream);color:var(--ink);font:300 18px/1.7 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:clip}
 img{max-width:100%;display:block}
 a{color:inherit}
@@ -52,19 +52,31 @@ h2.big{font-size:clamp(2.2rem,4.2vw,3.3rem);font-weight:400;margin-top:16px}
 .btns{display:flex;gap:14px;flex-wrap:wrap;justify-content:center}
 
 /* Header */
-header{position:absolute;inset:0 0 auto 0;z-index:10}
-header .wrap{display:flex;align-items:center;gap:30px;padding-top:22px;padding-bottom:22px}
+header{position:fixed;inset:0 0 auto 0;z-index:50;background:rgba(251,246,236,.96);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);border-bottom:1px solid rgba(201,162,75,.45);box-shadow:0 6px 20px -14px rgba(31,47,77,.35)}
+header .wrap{display:flex;align-items:center;gap:26px;padding-top:12px;padding-bottom:12px}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto}
-.brand img{width:56px;height:56px}
+.brand img{width:50px;height:50px}
 .brand span{font:500 1.3rem/1 var(--serif);color:var(--navy);letter-spacing:.02em}
-header nav{display:flex;gap:30px}
-header nav a{font:400 .8rem/1 var(--sans);letter-spacing:.15em;text-transform:uppercase;text-decoration:none;color:var(--navy);opacity:.85}
-header nav a:hover{opacity:1;color:var(--gold-ink)}
+header nav{display:flex;gap:6px}
+header nav a{position:relative;font:600 .86rem/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:var(--navy);padding:12px 12px}
+header nav a::after{content:"";position:absolute;left:12px;right:12px;bottom:4px;height:2px;background:var(--gold);transform:scaleX(0);transition:transform .25s ease}
+header nav a:hover,header nav a.on{color:var(--gold-ink)}
+header nav a:hover::after,header nav a.on::after{transform:scaleX(1)}
+.menu-btn{display:none;align-items:center;gap:8px;font:600 .8rem/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--navy);background:none;border:1px solid var(--gold);border-radius:999px;padding:0 16px;min-height:44px;cursor:pointer}
+.menu-btn span{display:block;width:18px;height:2px;background:currentColor;box-shadow:0 -6px 0 currentColor,0 6px 0 currentColor}
+.mobile-menu{display:none}
 .call-pill{display:inline-flex;align-items:center;gap:8px;font:500 .85rem/1 var(--sans);letter-spacing:.06em;text-decoration:none;
   padding:12px 20px;min-height:44px;border:1px solid var(--gold);border-radius:999px;color:var(--navy);background:rgba(251,246,236,.75)}
 .call-pill:hover{background:var(--gold);color:var(--navy-deep)}
 .call-pill svg{width:15px;height:15px;color:var(--gold-ink)}
-@media(max-width:980px){header nav{display:none}}
+@media(max-width:1100px){header nav a{font-size:.8rem;padding:12px 9px}header nav a::after{left:9px;right:9px}}
+@media(max-width:980px){header nav{display:none}.menu-btn{display:inline-flex}
+  .mobile-menu{display:block;position:fixed;inset:74px 0 auto 0;z-index:49;background:var(--cream);border-bottom:1px solid rgba(201,162,75,.5);box-shadow:0 20px 40px -20px rgba(31,47,77,.45);
+    transform:translateY(-8px);opacity:0;visibility:hidden;transition:opacity .25s ease,transform .25s ease,visibility .25s}
+  .mobile-menu.open{opacity:1;transform:none;visibility:visible}
+  .mobile-menu a{display:block;text-align:center;padding:17px 20px;border-top:1px solid rgba(201,162,75,.25);font:600 .95rem/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--navy);text-decoration:none}
+  .mobile-menu a.cta{background:linear-gradient(135deg,#D8B464,#C29A43);color:var(--navy-deep)}}
+@media(max-width:420px){.call-pill{padding:12px 14px;font-size:.8rem}header .wrap{gap:10px}}
 @media(max-width:520px){.brand span{display:none}}
 
 /* ---------- HERO ---------- */
@@ -281,9 +293,18 @@ footer .gold{width:40px;height:1px;background:var(--gold);margin:22px auto}
       <a href="#promise">Our Promise</a>
       <a href="#contact">Contact</a>
     </nav>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu"><span aria-hidden="true"></span>Menu</button>
     <a class="call-pill" href="tel:+12157919790"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>215.791.9790</a>
   </div>
 </header>
+<nav class="mobile-menu" id="mobile-menu" aria-label="Menu">
+  <a href="#why">Why Us</a>
+  <a href="#story">Our Story</a>
+  <a href="#plans">Care Plans</a>
+  <a href="#promise">Our Promise</a>
+  <a href="#contact">Contact</a>
+  <a class="cta" href="#contact" data-calendly>Book a Free 10-Minute Call</a>
+</nav>
 
 <main id="top">
 
@@ -304,7 +325,6 @@ footer .gold{width:40px;height:1px;background:var(--gold);margin:22px auto}
         <p class="what">A non-medical companion service for seniors whose families live far away or can&rsquo;t visit as often as they&rsquo;d like.</p>
         <div class="btns">
           <a class="btn" href="#contact" data-calendly>Book a Free 10-Minute Call</a>
-          <a class="btn ghost" href="tel:+12157919790">Call 215.791.9790</a>
         </div>
       </div>
 
@@ -505,6 +525,18 @@ footer .gold{width:40px;height:1px;background:var(--gold);margin:22px auto}
   // Every "Book" button and the "Now Welcoming New Families" badge will then open it in a new tab.
   // Until it's set, those buttons scroll down to the contact section instead.
   const CALENDLY_URL = '';
+
+  // Mobile menu
+  const mb = document.querySelector('.menu-btn'), mm = document.getElementById('mobile-menu');
+  mb.addEventListener('click', () => { const o = mm.classList.toggle('open'); mb.setAttribute('aria-expanded', o); });
+  mm.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { mm.classList.remove('open'); mb.setAttribute('aria-expanded', false); }));
+
+  // Highlight the tab for the section on screen
+  const tabs = [...document.querySelectorAll('header nav a')];
+  const secs = tabs.map(a => document.querySelector(a.getAttribute('href')));
+  const mark = () => { let i = -1; secs.forEach((s, k) => { if (s && s.getBoundingClientRect().top < 140) i = k; });
+    tabs.forEach((a, k) => a.classList.toggle('on', k === i)); };
+  addEventListener('scroll', mark, {passive: true}); mark();
   if (CALENDLY_URL) document.querySelectorAll('[data-calendly]').forEach(a => {
     a.href = CALENDLY_URL; a.target = '_blank'; a.rel = 'noopener';
   });
