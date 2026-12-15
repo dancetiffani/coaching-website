@@ -487,7 +487,7 @@ footer .gold{width:40px;height:1px;background:var(--gold);margin:22px auto}
         <p>I offer every family the same care and heart I gave my own.</p>
         <p class="sign">&mdash; Tiffani Dance</p>
         <p class="sign-role">Founder &amp; Family Liaison</p>
-        <div class="story-creds"><span>15+ Years of Experience</span><span>FBI &amp; Background Cleared</span></div>
+        <div class="story-creds"><span>15+ Years in Disability Support</span><span>FBI &amp; Background Cleared</span></div>
       </div>
     </div>
   </section>
@@ -576,7 +576,7 @@ footer .gold{width:40px;height:1px;background:var(--gold);margin:22px auto}
         <div><small>Proudly Serving</small><span>Philadelphia, Delaware &amp; New Jersey</span></div>
       </div>
       <div class="trust">
-        <span>Background Cleared &middot; 15+ Years Serving Families &middot; Photo Recaps After Every Visit</span>
+        <span>Background Cleared &middot; 15+ Years in Disability Support &middot; Photo Recaps After Every Visit</span>
       </div>
     </div>
   </section>
@@ -639,7 +639,7 @@ footer .gold{width:40px;height:1px;background:var(--gold);margin:22px auto}
   document.getElementById('plan-grid').innerHTML = plans.map(([n, s, t, f]) =>
     `<div class="plan${f ? ' featured' : ''}">${f ? '<span class="ribbon">Best Value</span>' : ''}<h3>${n}</h3><p class="sub">${s}</p><span class="line"></span><p>${t}</p>${f ? '<p class="save">Our best value: saving families over $115 a month</p>' : ''}</div>`).join('');
 
-  const creds = ['15+ Years Serving Families', 'FBI &amp; Background Verified', 'Photo &amp; Written Recap After Every Visit'];
+  const creds = ['15+ Years Supporting People with Disabilities', 'FBI &amp; Background Verified', 'Photo &amp; Written Recap After Every Visit'];
   document.getElementById('creds').innerHTML = creds.map(c => `<li>${tick}<span>${c}</span></li>`).join('');
 
   // Year-End Special: hide automatically after its end date (local time)
