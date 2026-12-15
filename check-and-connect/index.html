@@ -263,7 +263,13 @@ header nav a:hover::after,header nav a.on::after{transform:scaleX(1)}
 .plan.featured h3{font-size:2.15rem}
 .plan .tag{position:absolute;top:-13px;left:50%;transform:translateX(-50%);font:600 .68rem/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;
   color:var(--navy-deep);background:linear-gradient(135deg,#E6C77F,#C29A43);padding:8px 16px;border-radius:999px;white-space:nowrap}
-@media(max-width:900px){.plan-grid{grid-template-columns:1fr;max-width:440px;gap:30px}.plan.featured{transform:none}}
+.plan .ribbon{position:absolute;top:-15px;left:50%;transform:translateX(-50%);font:700 .72rem/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;
+  color:var(--navy-deep);background:linear-gradient(135deg,#EAD08A,#C9A24B 55%,#B88E36);padding:10px 30px 10px 32px;white-space:nowrap;
+  clip-path:polygon(0 0,100% 0,calc(100% - 10px) 50%,100% 100%,0 100%,10px 50%);box-shadow:0 6px 14px -6px rgba(0,0,0,.6)}
+.plan .save{margin-top:18px;padding-top:16px;border-top:1px solid rgba(201,162,75,.45);font:700 .98rem/1.45 var(--sans);color:var(--gold-soft)}
+.plans .price-note{font:italic 400 clamp(1.2rem,2vw,1.45rem)/1.45 var(--serif);color:#D9DCE4;max-width:30em;margin:0 auto 26px}
+@media(max-width:480px){.plans .btn{padding:18px 22px;letter-spacing:.08em;font-size:.84rem}}
+@media(max-width:900px){.plan-grid{grid-template-columns:1fr;max-width:440px;gap:34px}.plan.featured{transform:none;margin-top:8px}}
 .plans .call-big{font:italic 400 clamp(1.5rem,2.6vw,2rem)/1.3 var(--serif);color:var(--gold-soft)}
 .plans .call-big a{font-style:normal;font-weight:600;text-decoration:none;color:var(--cream);white-space:nowrap}
 
@@ -489,7 +495,8 @@ footer .gold{width:40px;height:1px;background:var(--gold);margin:22px auto}
       <div class="rule"></div>
       <p class="lead">Every family is different, so every plan is too. Tell us what you need and we&rsquo;ll take care of the rest.</p>
       <div class="plan-grid" id="plan-grid"></div>
-      <p class="call-big">Call today: <a href="tel:+12157919790">215.791.9790</a></p>
+      <p class="price-note">Pricing is shared personally during your free <span style="white-space:nowrap">10-minute</span> discovery call.</p>
+      <a class="btn" href="#contact" data-calendly>Book Your Free Discovery Call</a>
     </div>
   </section>
 
@@ -622,10 +629,10 @@ footer .gold{width:40px;height:1px;background:var(--gold);margin:22px auto}
   const plans = [
     ['Bridge', 'Our Signature Connection', 'One personal visit each month, with photos and a heartfelt recap sent to your family.'],
     ['Harbor', 'Our Steady Connection', 'Two visits each month, so your loved one always has something to look forward to.'],
-    ['Haven', 'Our Most Devoted Connection', 'Our most attentive plan, with the most time together. Ask us about it on your free call.', 'featured']
+    ['Haven', 'Our Premier Experience', 'Weekly visits, four each month, for families who want their loved one seen, celebrated and never forgotten.', 'featured']
   ];
   document.getElementById('plan-grid').innerHTML = plans.map(([n, s, t, f]) =>
-    `<div class="plan${f ? ' featured' : ''}"><h3>${n}</h3><p class="sub">${s}</p><span class="line"></span><p>${t}</p></div>`).join('');
+    `<div class="plan${f ? ' featured' : ''}">${f ? '<span class="ribbon">Best Value</span>' : ''}<h3>${n}</h3><p class="sub">${s}</p><span class="line"></span><p>${t}</p>${f ? '<p class="save">Our best value: saving families over $115 a month</p>' : ''}</div>`).join('');
 
   const creds = ['15+ Years Serving Families', 'FBI &amp; Background Verified'];
   document.getElementById('creds').innerHTML = creds.map(c => `<li>${tick}<span>${c}</span></li>`).join('');
