@@ -176,7 +176,10 @@ header nav a:hover{opacity:1;color:var(--gold-ink)}
 /* ---------- OUR STORY ---------- */
 .story{background:#FFFDF8;border-top:1px solid rgba(201,162,75,.25);border-bottom:1px solid rgba(201,162,75,.25)}
 .story-grid{display:grid;grid-template-columns:minmax(0,380px) 1fr;gap:clamp(40px,6vw,90px);align-items:start}
-.story-photo{position:sticky;top:40px}
+.story-photo{display:flex;flex-direction:column;gap:44px}
+.heritage{margin:0}
+.heritage .frame img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;object-position:50% 20%;outline:1px solid rgba(201,162,75,.6);outline-offset:-1px}
+.heritage figcaption{font:italic 400 1.08rem/1.5 var(--serif);color:var(--muted);text-align:center;margin:16px auto 0;max-width:22em}
 .story-photo .frame{padding:10px}
 .story-photo .ph{aspect-ratio:4/5;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;
   background:linear-gradient(160deg,#F7EFDF,#EFE3CB);outline:1px solid rgba(201,162,75,.6);outline-offset:-1px;color:var(--gold-ink)}
@@ -194,7 +197,7 @@ header nav a:hover{opacity:1;color:var(--gold-ink)}
 .story-creds span:not(:last-child)::after{content:"\00B7";color:var(--gold);margin:0 12px}
 @media(max-width:900px){
   .story-grid{grid-template-columns:1fr}
-  .story-photo{position:static;max-width:320px;margin:0 auto}
+  .story-photo{max-width:320px;margin:0 auto;gap:34px}
   .story-text{text-align:center}
   .story-text .rule{margin:22px auto 26px}
   .story-text .key{border-left:0;padding-left:0;border-top:1px solid var(--gold);border-bottom:1px solid var(--gold);padding:14px 0}
@@ -378,6 +381,10 @@ footer .gold{width:40px;height:1px;background:var(--gold);margin:22px auto}
             <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="32" cy="24" r="11"/><path d="M12 56c2-11 10-17 20-17s18 6 20 17"/></svg>
             <small>Photo coming soon</small>
           </div>
+        </figure>
+        <figure class="heritage">
+          <div class="frame"><img loading="lazy" decoding="async" src="images/heritage.jpg" width="700" height="875" alt="A vintage sepia photo of the founder&rsquo;s father with his arm around his own father"></div>
+          <figcaption>My father and his father. They taught me early: you show up for the ones you love.</figcaption>
         </figure>
       </div>
 
