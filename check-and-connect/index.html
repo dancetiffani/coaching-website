@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Check and Connect Family Services | Your bridge to the ones you love</title>
-<meta name="description" content="Friendly, regular check-in visits and video calls for your loved one in a nursing home, care home or hospital. Based in Greater Philadelphia, serving Philadelphia, Delaware and New Jersey. Call 215.791.9790 for a free 10-minute call.">
+<meta name="description" content="Friendly, regular check-in visits and video calls for your loved one in a nursing home, care home or hospital. Based in Greater Philadelphia, serving Philadelphia, Delaware and New Jersey. Book a free 10-minute discovery call.">
 <meta name="theme-color" content="#1F2F4D">
 <link rel="icon" type="image/svg+xml" href="images/icon.svg">
 <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
@@ -65,8 +65,8 @@ header nav a:hover::after,header nav a.on::after{transform:scaleX(1)}
 .menu-btn{display:none;align-items:center;gap:8px;font:600 .8rem/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--navy);background:none;border:1px solid var(--gold);border-radius:999px;padding:0 16px;min-height:44px;cursor:pointer}
 .menu-btn span{display:block;width:18px;height:2px;background:currentColor;box-shadow:0 -6px 0 currentColor,0 6px 0 currentColor}
 .mobile-menu{display:none}
-.call-pill{display:inline-flex;align-items:center;gap:8px;font:500 .85rem/1 var(--sans);letter-spacing:.06em;text-decoration:none;
-  padding:12px 20px;min-height:44px;border:1px solid var(--gold);border-radius:999px;color:var(--navy);background:rgba(251,246,236,.75)}
+.call-pill{display:inline-flex;align-items:center;gap:7px;font:500 .78rem/1 var(--sans);letter-spacing:.06em;text-decoration:none;
+  padding:9px 15px;min-height:40px;border:1px solid rgba(201,162,75,.8);border-radius:999px;color:var(--navy);background:transparent}
 .call-pill:hover{background:var(--gold);color:var(--navy-deep)}
 .call-pill svg{width:15px;height:15px;color:var(--gold-ink)}
 @media(max-width:1100px){header nav a{font-size:.8rem;padding:12px 9px}header nav a::after{left:9px;right:9px}}
@@ -142,6 +142,7 @@ header nav a:hover::after,header nav a.on::after{transform:scaleX(1)}
   .frame::after{inset:9px}
   .frame img{aspect-ratio:1/1}
 }
+@media(max-width:480px){.hero .btns .btn{white-space:normal;text-align:center;line-height:1.35}}
 @media(max-width:420px){
   .badge .pill{font-size:.74rem;letter-spacing:.12em;padding:11px 18px 11px 14px}
   .hero .btns .btn{width:100%;justify-content:center}
@@ -195,57 +196,48 @@ header nav a:hover::after,header nav a.on::after{transform:scaleX(1)}
 
 /* ---------- OUR STORY ---------- */
 .story{background:#FFFDF8;border-top:1px solid rgba(201,162,75,.25);border-bottom:1px solid rgba(201,162,75,.25)}
-.story-grid{display:grid;grid-template-columns:minmax(0,380px) 1fr;gap:clamp(40px,6vw,90px);align-items:start}
-.story-photo{display:flex;flex-direction:column;gap:44px}
-.heritage{margin:0}
-.heritage .frame img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;object-position:50% 20%;outline:1px solid rgba(150,112,40,.55);outline-offset:-1px}
-.heritage figcaption{font:italic 400 1.08rem/1.5 var(--serif);color:var(--muted);text-align:center;margin:16px auto 0;max-width:22em}
-
-.story-photo .ph{aspect-ratio:4/5;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;
-  background:linear-gradient(160deg,#F7EFDF,#EFE3CB);outline:1px solid rgba(201,162,75,.6);outline-offset:-1px;color:var(--gold-ink)}
-.story-photo .ph svg{width:38%;height:auto;opacity:.55}
-.story-photo .ph small{font:500 .7rem/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;opacity:.8}
-.story-text h2{font-size:clamp(2.3rem,4.2vw,3.3rem);font-weight:400;margin-top:14px}
-.story-text .rule{margin:22px 0 26px}
-.story-text .open{font:italic 400 clamp(1.35rem,2.2vw,1.7rem)/1.4 var(--serif);color:var(--navy);margin-bottom:22px}
-.story-text p{color:var(--ink);margin-bottom:18px}
-.story-text .key{font:500 clamp(1.25rem,2vw,1.5rem)/1.4 var(--serif);color:var(--navy);padding-left:18px;border-left:2px solid var(--gold);margin:26px 0}
-.story-text .sign{font:400 clamp(2.1rem,4vw,2.8rem)/1.1 'Pinyon Script', 'Snell Roundhand', cursive;color:var(--gold-ink);margin:30px 0 4px}
-.story-text .sign-role{font:500 .74rem/1.4 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--muted)}
-.story-creds{display:flex;flex-wrap:wrap;gap:8px 0;margin-top:30px;padding-top:22px;border-top:1px solid rgba(201,162,75,.35);
+.story-head{text-align:center;margin-bottom:56px}
+.story-head h2{font-size:clamp(2.3rem,4.2vw,3.3rem);font-weight:400;margin-top:14px}
+.srow{display:grid;grid-template-columns:280px minmax(0,1fr);gap:clamp(36px,6vw,70px);align-items:center;max-width:940px;margin:0 auto 64px}
+.srow.flip{grid-template-columns:minmax(0,1fr) 280px}
+.srow.flip .sphoto{order:2}
+.sphoto{margin:0}
+.sframe{padding:7px;background:#FFFDF8;border:1.5px solid var(--gold);box-shadow:0 18px 34px -20px rgba(92,58,14,.55),0 4px 10px -6px rgba(60,38,10,.25)}
+.sframe img{width:100%;height:auto;display:block;object-fit:cover;outline:1px solid rgba(201,162,75,.45);outline-offset:-1px}
+.sframe .vintage{aspect-ratio:4/5;object-position:50% 22%}
+.sframe .tall{aspect-ratio:400/732}
+.sphoto figcaption{font:italic 400 1.02rem/1.5 var(--serif);color:var(--muted);text-align:center;margin:14px auto 0;max-width:20em}
+.stext p{color:var(--ink);margin-bottom:16px}
+.stext .open{font:italic 400 clamp(1.5rem,2.6vw,2rem)/1.4 var(--serif);color:var(--navy)}
+.story .key{font:500 clamp(1.3rem,2.1vw,1.6rem)/1.4 var(--serif);color:var(--navy);text-align:center;max-width:30em;margin:0 auto 64px;padding:18px 0;
+  border-top:1px solid var(--gold);border-bottom:1px solid var(--gold)}
+.story-close{text-align:center;max-width:680px;margin:0 auto}
+.story-close p{color:var(--ink)}
+.story-close .sign{font:400 clamp(2.1rem,4vw,2.8rem)/1.1 'Pinyon Script', 'Snell Roundhand', cursive;color:var(--gold-ink);margin:26px 0 4px}
+.story-close .sign-role{font:500 .74rem/1.4 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--muted)}
+.story-creds{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 0;margin-top:30px;padding-top:22px;border-top:1px solid rgba(201,162,75,.35);
   font:500 .78rem/1.4 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--navy)}
 .story-creds span:not(:last-child)::after{content:"\00B7";color:var(--gold);margin:0 12px}
+
+/* Photo of me with my aunt: kind words where the background was */
+.visit{position:relative;container-type:inline-size;line-height:0}
+.sframe .visit img{aspect-ratio:700/1075}
+.visit-words{position:absolute;left:56%;right:1%;top:4%;height:38%;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;
+  font:italic 500 6cqw/1.22 var(--serif);color:var(--navy);margin:0}
+.visit-words svg{width:6.5cqw;height:6.5cqw;color:var(--gold);margin-bottom:2.5cqw}
+.visit-words span{display:block;font:italic 400 4.4cqw/1.35 var(--serif);color:var(--gold-ink);margin-top:3cqw;padding-top:3cqw;border-top:1px solid rgba(201,162,75,.6)}
+
 @media(max-width:900px){
-  .story-grid{grid-template-columns:1fr}
-  .story-photo{max-width:320px;margin:0 auto;gap:34px}
-  .story-text{text-align:center}
-  .story-text .rule{margin:22px auto 26px}
-  .story-text .key{border-left:0;padding-left:0;border-top:1px solid var(--gold);border-bottom:1px solid var(--gold);padding:14px 0}
-  .story-creds{justify-content:center}
-  .story-photo{max-width:340px}
-  .story-text .eyebrow{letter-spacing:.18em;font-size:.7rem;line-height:1.5}
+  .story-head{margin-bottom:40px}
+  .story-head .eyebrow{letter-spacing:.18em;font-size:.7rem;line-height:1.5}
+  .srow,.srow.flip{grid-template-columns:1fr;gap:26px;margin-bottom:46px;text-align:center}
+  .srow .sphoto,.srow.flip .sphoto{order:2;width:60vw;max-width:300px;margin:0 auto}
+  .story .key{margin-bottom:46px}
 }
 @media(max-width:560px){
   .story-creds{flex-direction:column;align-items:center;gap:6px}
   .story-creds span::after{display:none}
 }
-
-.visit{position:relative;container-type:inline-size;line-height:0}
-.heritage .frame .visit img{width:100%;height:auto;aspect-ratio:700/1075;object-fit:cover;outline:1px solid rgba(150,112,40,.55);outline-offset:-1px}
-.visit-words{position:absolute;left:56.5%;right:1%;top:4%;height:38%;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;
-  font:italic 500 5.6cqw/1.25 var(--serif);color:var(--navy);margin:0}
-.visit-words svg{width:6cqw;height:6cqw;color:var(--gold);margin-bottom:2.5cqw}
-.visit-words span{display:block;font:600 2.05cqw/1.65 var(--sans);font-style:normal;letter-spacing:.06em;white-space:nowrap;text-transform:uppercase;color:var(--gold-ink);margin-top:3cqw;padding-top:3cqw;border-top:1px solid rgba(201,162,75,.6)}
-
-.ref{display:flex;align-items:center;gap:22px;margin-top:26px;padding-top:24px;border-top:1px solid rgba(201,162,75,.4)}
-.phone{flex:none;width:118px;padding:6px;border-radius:20px;background:var(--navy-deep);
-  box-shadow:inset 0 0 0 1.5px var(--gold),0 14px 26px -14px rgba(60,38,10,.55)}
-.phone img{width:100%;height:auto;aspect-ratio:400/732;object-fit:cover;border-radius:14px}
-.exp .ref-text p{font:italic 500 1.5rem/1.3 var(--serif);color:var(--ink);margin:6px 0 10px}
-.ref-text small{font:500 .68rem/1 var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--gold-ink)}
-.ref-text a{font:600 .8rem/1.4 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--gold-ink);text-decoration:none;border-bottom:1px solid var(--gold)}
-@media(max-width:860px){.ref{text-align:left}}
-@media(max-width:420px){.phone{width:96px}}
 
 /* ---------- CARE PLANS ---------- */
 .plans{background:var(--navy-deep);color:#D9DCE4}
@@ -314,6 +306,7 @@ header nav a:hover::after,header nav a.on::after{transform:scaleX(1)}
 .details span,.details a{font:500 1.3rem/1.3 var(--serif);color:var(--cream);text-decoration:none}
 @media(max-width:420px){.details a[href^=mailto]{font-size:1.1rem}}
 .details a{border-bottom:1px solid rgba(226,194,122,.5)}
+.details .call-note{display:block;max-width:17em;margin:10px auto 0;font:italic 400 .98rem/1.45 var(--serif);color:#BFC5D2}
 .trust{margin-top:60px;padding-top:30px;border-top:1px solid rgba(226,194,122,.35);display:flex;flex-wrap:wrap;justify-content:center;gap:10px 26px;font:500 .74rem/1.5 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:var(--cream)}
 
 footer{background:var(--navy-deep);color:#AEB4C4;text-align:center;padding:56px 0 46px;font-size:.88rem}
@@ -351,7 +344,7 @@ footer .gold{width:40px;height:1px;background:var(--gold);margin:22px auto}
   <a href="#plans">Care Plans</a>
   <a href="#promise">Our Promise</a>
   <a href="#contact">Contact</a>
-  <a class="cta" href="#contact" data-calendly>Book a Free 10-Minute Call</a>
+  <a class="cta" href="#msg-form" data-calendly>Book Your Free Discovery Call</a>
 </nav>
 
 <main id="top">
@@ -364,15 +357,15 @@ footer .gold{width:40px;height:1px;background:var(--gold);margin:22px auto}
         <h1>When you can&rsquo;t be there, <em>we are.</em></h1>
 
         <!-- Announcement badge: opens your booking calendar in a new tab -->
-        <a class="badge" href="#contact" data-calendly>
+        <a class="badge" href="#msg-form" data-calendly>
           <span class="pill"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 20.6l-1.3-1.2C5.9 15 3 12.4 3 9.1 3 6.4 5.1 4.3 7.8 4.3c1.5 0 3 .7 4.2 1.9 1.2-1.2 2.7-1.9 4.2-1.9C18.9 4.3 21 6.4 21 9.1c0 3.3-2.9 5.9-7.7 10.3z"/></svg>Now Welcoming New Families<svg class="spark" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1.5c.6 4.9 2.6 7.4 7.5 8.5-4.9 1.1-6.9 3.6-7.5 8.5-.6-4.9-2.6-7.4-7.5-8.5 4.9-1.1 6.9-3.6 7.5-8.5z"/><circle cx="19.5" cy="19.5" r="1.6" fill="currentColor"/></svg></span>
-          <small>We&rsquo;d love to meet you and your loved one. <u>Book your free <span style="white-space:nowrap">10-minute</span> call today.</u></small>
+          <small>We&rsquo;d love to meet you and your loved one. <u>Book your free <span style="white-space:nowrap">10-minute</span> discovery call today.</u></small>
         </a>
 
         <p class="tagline">Your bridge to staying connected with the ones you love.</p>
         <p class="what">A non-medical companion service for seniors whose families live far away or can&rsquo;t visit as often as they&rsquo;d like.</p>
         <div class="btns">
-          <a class="btn" href="#contact" data-calendly>Book a Free 10-Minute Call</a>
+          <a class="btn" href="#msg-form" data-calendly>Book Your Free 10-Minute Discovery Call</a>
         </div>
       </div>
 
@@ -431,14 +424,6 @@ footer .gold{width:40px;height:1px;background:var(--gold);margin:22px auto}
           <h2>We bring the family to them.</h2>
           <p>During our visits we help your loved one call and video-chat with the people they love, so you can see them, hear them and share the moment, wherever life takes you.</p>
           <p>Every visit is treated like a visit with our own family.</p>
-          <div class="ref">
-            <div class="phone"><img loading="lazy" decoding="async" src="images/video-chat.jpg" width="400" height="732" alt="A smiling family member on a video chat with her loved one during a visit"></div>
-            <div class="ref-text">
-              <small>Real moment</small>
-              <p>Love doesn&rsquo;t stop at distance.</p>
-              <a href="#contact" data-calendly>Book a connection for the one you love &rarr;</a>
-            </div>
-          </div>
         </div>
       </div>
       <div class="row flip reveal">
@@ -456,29 +441,49 @@ footer .gold{width:40px;height:1px;background:var(--gold);margin:22px auto}
 
   <!-- ================= OUR STORY ================= -->
   <section class="story" id="story">
-    <div class="wrap story-grid">
-      <div class="story-photo reveal">
-        <figure class="heritage visit-fig">
-          <div class="frame"><div class="visit">
-            <img loading="lazy" decoding="async" src="images/visit.jpg" width="700" height="1075" alt="Tiffani Dance smiling cheek to cheek with her Aunt Mary during a visit">
-            <p class="visit-words"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 20.6l-1.3-1.2C5.9 15 3 12.4 3 9.1 3 6.4 5.1 4.3 7.8 4.3c1.5 0 3 .7 4.2 1.9 1.2-1.2 2.7-1.9 4.2-1.9C18.9 4.3 21 6.4 21 9.1c0 3.3-2.9 5.9-7.7 10.3z"/></svg>We make every visit memorable.<span>Warm company. A familiar smile.<br>A moment to treasure.</span></p>
-          </div></div>
-          <figcaption>Me with my Aunt Mary. Showing up is how we say &ldquo;I love you.&rdquo;</figcaption>
-        </figure>
-        <figure class="heritage">
-          <div class="frame"><img loading="lazy" decoding="async" src="images/heritage.jpg" width="700" height="875" alt="A vintage sepia photo of the founder&rsquo;s father with his arm around his own father"></div>
-          <figcaption>My father and his father. They taught me early: you show up for the ones you love.</figcaption>
-        </figure>
-      </div>
-
-      <div class="story-text reveal">
+    <div class="wrap">
+      <div class="story-head reveal">
         <span class="eyebrow">The Heart Behind Check and Connect</span>
         <h2>Our Story</h2>
         <div class="rule"></div>
-        <p class="open">I know what it means to want to be there for the people you love.</p>
-        <p>For more than 10 years, I&rsquo;ve been visiting and caring for the people I love: my mother, my aunt and my father. For three of those years, I cared for my father, trading off with my sister so he always had one of us by his side. Those years taught me that time with our loved ones is precious, and that showing up isn&rsquo;t always easy. Careers, children and everyday responsibilities pull us in every direction, even when our hearts want to be right there with them.</p>
-        <p class="key">That&rsquo;s why I started Check and Connect Family Services.</p>
-        <p>When you can&rsquo;t be there, I will. I bring a warm, cheerful face to your loved one, so they feel valued, celebrated and never forgotten. And I bring that connection back to you, with updates, photos and moments that let you know they&rsquo;re okay.</p>
+      </div>
+
+      <div class="srow reveal">
+        <figure class="sphoto">
+          <div class="sframe"><img class="vintage" loading="lazy" decoding="async" src="images/heritage.jpg" width="700" height="875" alt="A vintage sepia photo of the founder&rsquo;s father with his arm around his own father"></div>
+          <figcaption>Generations of showing up for the ones we love.</figcaption>
+        </figure>
+        <div class="stext">
+          <p class="open">I know what it means to want to be there for the people you love.</p>
+        </div>
+      </div>
+
+      <div class="srow flip reveal">
+        <figure class="sphoto">
+          <div class="sframe"><div class="visit">
+            <img loading="lazy" decoding="async" src="images/visit.jpg" width="700" height="1075" alt="Tiffani Dance smiling cheek to cheek with her aunt during a visit">
+            <p class="visit-words"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 20.6l-1.3-1.2C5.9 15 3 12.4 3 9.1 3 6.4 5.1 4.3 7.8 4.3c1.5 0 3 .7 4.2 1.9 1.2-1.2 2.7-1.9 4.2-1.9C18.9 4.3 21 6.4 21 9.1c0 3.3-2.9 5.9-7.7 10.3z"/></svg>We make every visit memorable.<span>Warm company.<br>A familiar smile.<br>A moment to treasure.</span></p>
+          </div></div>
+          <figcaption>Me with my aunt. Showing up is how we say &lsquo;I love you.&rsquo;</figcaption>
+        </figure>
+        <div class="stext">
+          <p>For more than 10 years, I&rsquo;ve been visiting and caring for the people I love: my mother, my aunt and my father. For three of those years, I cared for my father, trading off with my sister so he always had one of us by his side. Those years taught me that time with our loved ones is precious, and that showing up isn&rsquo;t always easy. Careers, children and everyday responsibilities pull us in every direction, even when our hearts want to be right there with them.</p>
+        </div>
+      </div>
+
+      <p class="key reveal">That&rsquo;s why I started Check and Connect Family Services.</p>
+
+      <div class="srow reveal">
+        <figure class="sphoto">
+          <div class="sframe"><img class="tall" loading="lazy" decoding="async" src="images/video-chat.jpg" width="600" height="1098" alt="The founder&rsquo;s sister in California smiling on a video call with their aunt during a visit"></div>
+          <figcaption>My sister in California joining a visit with our aunt. Family stays connected, even from miles away.</figcaption>
+        </figure>
+        <div class="stext">
+          <p>When you can&rsquo;t be there, I will. I bring a warm, cheerful face to your loved one, so they feel valued, celebrated and never forgotten. And I bring that connection back to you, with updates, photos and moments that let you know they&rsquo;re okay.</p>
+        </div>
+      </div>
+
+      <div class="story-close reveal">
         <p>I offer every family the same care and heart I gave my own.</p>
         <p class="sign">&mdash; Tiffani Dance</p>
         <p class="sign-role">Founder &amp; Family Liaison</p>
@@ -496,7 +501,7 @@ footer .gold{width:40px;height:1px;background:var(--gold);margin:22px auto}
       <p class="lead">Every family is different, so every plan is too. Tell us what you need and we&rsquo;ll take care of the rest.</p>
       <div class="plan-grid" id="plan-grid"></div>
       <p class="price-note">Pricing is shared personally during your free <span style="white-space:nowrap">10-minute</span> discovery call.</p>
-      <a class="btn" href="#contact" data-calendly>Book Your Free Discovery Call</a>
+      <a class="btn" href="#msg-form" data-calendly>Book Your Free Discovery Call</a>
     </div>
   </section>
 
@@ -539,13 +544,13 @@ footer .gold{width:40px;height:1px;background:var(--gold);margin:22px auto}
   <section class="contact center" id="contact">
     <div class="wrap reveal">
       <span class="eyebrow">Let&rsquo;s Get Acquainted</span>
-      <h2 class="big">Start With a Free 10-Minute Call</h2>
+      <h2 class="big">Start With a Free <span style="white-space:nowrap">10-Minute</span> Discovery Call</h2>
       <div class="rule"></div>
       <p class="lead">Tell us about your loved one. We&rsquo;ll listen, share exactly how it works and help you find the right plan. No pressure, just a friendly conversation.</p>
       <div class="btns">
-        <a class="btn" href="#contact" data-calendly>Book Your Free Call</a>
+        <a class="btn" href="#msg-form" data-calendly>Book Your Free Discovery Call</a>
         <a class="btn ghost" href="tel:+12157919790">Call 215.791.9790</a>
-        <a class="btn ghost" href="mailto:CheckandconnectFS@gmail.com?subject=Free%2010-minute%20call">Email Us</a>
+        <a class="btn ghost" href="mailto:CheckandconnectFS@gmail.com?subject=Free%2010-minute%20discovery%20call">Email Us</a>
       </div>
       <!-- CONTACT FORM: messages are delivered to CheckandconnectFS@gmail.com by FormSubmit (formsubmit.co).
            The very first message sends a one-time "Activate form" email to that inbox. Click it once, and every message after that arrives normally. -->
@@ -565,13 +570,13 @@ footer .gold{width:40px;height:1px;background:var(--gold);margin:22px auto}
         <p class="form-status" role="status" aria-live="polite"></p>
       </form>
       <div class="details">
-        <div><small>Telephone</small><a href="tel:+12157919790">215.791.9790</a></div>
+        <div><small>Telephone</small><a href="tel:+12157919790">215.791.9790</a><em class="call-note">Calls and texts welcome. If I&rsquo;m with a family, I&rsquo;ll return your call within 24 hours.</em></div>
         <div><small>Email</small><a href="mailto:CheckandconnectFS@gmail.com">CheckandconnectFS@gmail.com</a></div>
         <div><small>Based In</small><span>Greater Philadelphia</span></div>
         <div><small>Proudly Serving</small><span>Philadelphia, Delaware &amp; New Jersey</span></div>
       </div>
       <div class="trust">
-        <span>15+ Years Serving Families &middot; Background Cleared</span>
+        <span>Background Cleared &middot; 15+ Years Serving Families &middot; Photo Recaps After Every Visit</span>
       </div>
     </div>
   </section>
@@ -592,7 +597,7 @@ footer .gold{width:40px;height:1px;background:var(--gold);margin:22px auto}
   // ===== BOOKING LINK =====
   // Paste your Calendly link between the quotes, e.g. 'https://calendly.com/your-name/10min'.
   // Every "Book" button and the "Now Welcoming New Families" badge will then open it in a new tab.
-  // Until it's set, those buttons scroll down to the contact section instead.
+  // Until it's set, those buttons scroll down to the contact form instead.
   const CALENDLY_URL = '';
 
   // Mobile menu
@@ -634,7 +639,7 @@ footer .gold{width:40px;height:1px;background:var(--gold);margin:22px auto}
   document.getElementById('plan-grid').innerHTML = plans.map(([n, s, t, f]) =>
     `<div class="plan${f ? ' featured' : ''}">${f ? '<span class="ribbon">Best Value</span>' : ''}<h3>${n}</h3><p class="sub">${s}</p><span class="line"></span><p>${t}</p>${f ? '<p class="save">Our best value: saving families over $115 a month</p>' : ''}</div>`).join('');
 
-  const creds = ['15+ Years Serving Families', 'FBI &amp; Background Verified'];
+  const creds = ['15+ Years Serving Families', 'FBI &amp; Background Verified', 'Photo &amp; Written Recap After Every Visit'];
   document.getElementById('creds').innerHTML = creds.map(c => `<li>${tick}<span>${c}</span></li>`).join('');
 
   // Year-End Special: hide automatically after its end date (local time)
