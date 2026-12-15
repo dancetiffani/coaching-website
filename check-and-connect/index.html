@@ -476,7 +476,7 @@ footer .gold{width:40px;height:1px;background:var(--gold);margin:22px auto}
         <p>I offer every family the same care and heart I gave my own.</p>
         <p class="sign">&mdash; Tiffani Dance</p>
         <p class="sign-role">Founder &amp; Family Liaison</p>
-        <div class="story-creds"><span>15+ Years of Experience</span><span>CPR Certified</span><span>FBI &amp; Background Cleared</span></div>
+        <div class="story-creds"><span>15+ Years of Experience</span><span>FBI &amp; Background Cleared</span></div>
       </div>
     </div>
   </section>
@@ -564,7 +564,7 @@ footer .gold{width:40px;height:1px;background:var(--gold);margin:22px auto}
         <div><small>Proudly Serving</small><span>Philadelphia, Delaware &amp; New Jersey</span></div>
       </div>
       <div class="trust">
-        <span>Background Cleared &middot; CPR Certified &middot; 15+ Years Serving Families</span>
+        <span>15+ Years Serving Families &middot; Background Cleared</span>
       </div>
     </div>
   </section>
@@ -627,7 +627,7 @@ footer .gold{width:40px;height:1px;background:var(--gold);margin:22px auto}
   document.getElementById('plan-grid').innerHTML = plans.map(([n, s, t, f]) =>
     `<div class="plan${f ? ' featured' : ''}"><h3>${n}</h3><p class="sub">${s}</p><span class="line"></span><p>${t}</p></div>`).join('');
 
-  const creds = ['FBI &amp; Background Verified', 'CPR Certified', '15+ Years Serving Families'];
+  const creds = ['15+ Years Serving Families', 'FBI &amp; Background Verified'];
   document.getElementById('creds').innerHTML = creds.map(c => `<li>${tick}<span>${c}</span></li>`).join('');
 
   // Year-End Special: hide automatically after its end date (local time)
