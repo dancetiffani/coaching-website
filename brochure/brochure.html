@@ -69,8 +69,8 @@ p{margin-bottom:8pt}
 .back h2{color:var(--cream);font-size:24pt}
 .back .eyebrow{color:var(--gold-soft)}
 .back p{color:#CDD0D9;font-size:10pt}
-.back .seal{width:0.95in;height:0.95in;margin:0 auto 18pt}
-.contact{margin:16pt 0 0;display:grid;gap:13pt}
+.back .seal{width:0.8in;height:0.8in;margin:0 auto 12pt}
+.contact{margin:12pt 0 0;display:grid;gap:9pt}
 .contact small{display:block;font:700 6.8pt/1 var(--sans);letter-spacing:.3em;text-transform:uppercase;color:var(--gold-soft);margin-bottom:5pt}
 .contact span{font:500 13pt/1.2 var(--serif);color:var(--cream);letter-spacing:.02em}
 .closing{margin-top:auto;font:italic 500 13pt/1.35 var(--serif);color:var(--gold-soft)}
@@ -130,10 +130,14 @@ p{margin-bottom:8pt}
 .callout{margin:auto 0 0;padding-top:16pt;border-top:1px solid rgba(194,155,74,.5);text-align:center}
 .callout .q{font:italic 500 18pt/1.2 var(--serif);color:var(--navy)}
 .callout .ph{font:600 24pt/1.2 var(--serif);color:var(--navy);margin-top:4pt;letter-spacing:.02em}
+.callout .book{display:flex;align-items:center;justify-content:center;gap:10pt;margin-top:7pt}
+.callout .book img{width:0.85in;height:0.85in;padding:3pt;background:#fff;border:0.6pt solid var(--gold)}
+.callout .book small{text-align:left;margin:0}
 .callout small{display:block;margin-top:5pt;font:700 6.8pt/1.4 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--gold-ink)}
 .creds{list-style:none;margin:12pt auto 0;padding:9pt 0 0;border-top:1px solid rgba(194,155,74,.45);max-width:2.9in}
 .creds li{font:700 6.6pt/1.9 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--navy)}
 /* Year-End Special starburst (solid colours only, prints cleanly) */
+.cover .who{font:700 8.6pt/1.4 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--gold-ink);margin:10pt 0 0}
 .promo-wrap{position:absolute;top:3.86in;left:50%;margin-left:-0.8in;width:1.6in;z-index:4;text-align:center}
 .promo{position:relative;width:1.6in;height:1.6in;transform:rotate(4deg)}
 .promo-text .fine{font:italic 400 5.7pt/1.1 var(--sans);margin-top:2pt}
@@ -149,10 +153,10 @@ p{margin-bottom:8pt}
 .promise .tp{list-style:none;margin-top:3pt}
 .promise .tp li{display:flex;gap:6pt;align-items:flex-start;font:600 9pt/1.35 var(--sans);color:var(--ink);margin-bottom:3pt;letter-spacing:.01em}
 .promise .tp li svg{flex:0 0 9pt;width:9pt;height:9pt;margin-top:2.2pt;color:var(--gold)}
-.contact:has(+ .back-creds){margin-bottom:14pt}
+.contact:has(+ .back-creds){margin-bottom:10pt}
 .back-creds{margin:auto auto 0;border-top-color:rgba(226,194,122,.45)}
 .back-creds li{color:var(--cream)}
-.back-creds + .closing{margin-top:16pt}
+.back-creds + .closing{margin-top:10pt}
 </style>
 </head>
 <body>
@@ -203,6 +207,7 @@ p{margin-bottom:8pt}
       <!-- CONTACT: phone and email -->
       <div><small>Telephone</small><span>215.791.9790</span></div>
       <div><small>Email</small><span>CheckandconnectFS@gmail.com</span></div>
+      <div><small>Website</small><span>checkandconnectfs.com</span></div>
       <div><small>Based In</small><span>Greater Philadelphia</span></div>
       <div><small>Proudly Serving</small><span>Philadelphia, Delaware<br>&amp; New Jersey</span></div>
     </div>
@@ -216,22 +221,11 @@ p{margin-bottom:8pt}
 
   <!-- Front cover (right) -->
   <div class="panel w-full cover">
-    <!-- PROMO: Year-End Special starburst. Delete this whole block when the offer ends. -->
-    <div class="promo-wrap" role="note" aria-label="Year-end special: Ask how you can get one free connection with your loved one. Offer ends January 3, 2027. Restrictions apply.">
-    <div class="promo">
-      <svg viewBox="0 0 100 100" aria-hidden="true"><polygon points="50.0,1.0 55.8,9.4 63.8,3.0 67.0,12.7 76.5,8.8 76.8,19.0 87.0,17.9 84.5,27.8 94.6,29.6 89.3,38.4 98.5,43.0 91.0,50.0 98.5,57.0 89.3,61.6 94.6,70.4 84.5,72.2 87.0,82.1 76.8,81.0 76.5,91.2 67.0,87.3 63.8,97.0 55.8,90.6 50.0,99.0 44.2,90.6 36.2,97.0 33.0,87.3 23.5,91.2 23.2,81.0 13.0,82.1 15.5,72.2 5.4,70.4 10.7,61.6 1.5,57.0 9.0,50.0 1.5,43.0 10.7,38.4 5.4,29.6 15.5,27.8 13.0,17.9 23.2,19.0 23.5,8.8 33.0,12.7 36.2,3.0 44.2,9.4" transform="translate(1.6 1.8)" fill="#1B2A47"/><polygon points="50.0,1.0 55.8,9.4 63.8,3.0 67.0,12.7 76.5,8.8 76.8,19.0 87.0,17.9 84.5,27.8 94.6,29.6 89.3,38.4 98.5,43.0 91.0,50.0 98.5,57.0 89.3,61.6 94.6,70.4 84.5,72.2 87.0,82.1 76.8,81.0 76.5,91.2 67.0,87.3 63.8,97.0 55.8,90.6 50.0,99.0 44.2,90.6 36.2,97.0 33.0,87.3 23.5,91.2 23.2,81.0 13.0,82.1 15.5,72.2 5.4,70.4 10.7,61.6 1.5,57.0 9.0,50.0 1.5,43.0 10.7,38.4 5.4,29.6 15.5,27.8 13.0,17.9 23.2,19.0 23.5,8.8 33.0,12.7 36.2,3.0 44.2,9.4" fill="#FFD100" stroke="#1B2A47" stroke-width="1.1" stroke-linejoin="round"/></svg>
-      <div class="promo-text">
-        <b>Year-End Special!</b>
-        <span>Ask how you can get one <strong>FREE</strong> connection with your loved one!</span>
-        <em>Offer ends Jan.&nbsp;3,&nbsp;2027.</em>
-        <i class="fine">Restrictions apply.</i>
-      </div>
-    </div>
-    </div>
     <img class="seal" src="images/logo-icon.svg" alt="Check and Connect Family Services seal">
     <h1>Check and Connect<span class="sub">Family Services</span></h1>
     <div class="rule c"></div>
     <p class="tagline">Your bridge to staying connected with the ones you love</p>
+    <p class="who">Companion visits for seniors<br>and adults with disabilities</p>
     <div class="haze">
       <!-- PHOTO: front cover. Replace images/cover.jpg -->
       <img class="photo" src="images/cover.jpg" alt="A visitor smiling with an older loved one">
@@ -273,7 +267,7 @@ p{margin-bottom:8pt}
     </ol>
     <div class="callout">
       <p class="q">Ready when you are.</p>
-      <small>Your free 10-minute discovery call starts here &rarr;</small>
+      <div class="book"><img src="images/qr-book.svg" alt="QR code to book a free discovery call"><small>Scan to book your<br>free 10-minute<br>discovery call</small></div>
     </div>
   </div>
 
@@ -289,7 +283,7 @@ p{margin-bottom:8pt}
     <div class="member">
       <h3>Choose Your Care Plan</h3>
       <ul class="plans">
-        <li><b>Bridge</b> <i>Our Signature Connection</i><span>One visit a month, with photos and a recap.</span></li>
+        <li><b>Bridge</b> <i>Our Signature Connection</i><span>One visit a month, with a personalized visit update.</span></li>
         <li><b>Harbor</b> <i>Our Steady Connection</i><span>Two visits a month to look forward to.</span></li>
         <li class="best"><b>Haven</b> <i>Our Premier Experience</i><span><em>Best Value</em> Weekly visits, four each month.</span></li>
       </ul>
